@@ -1,6 +1,43 @@
 {
   "editions": [
     {
+      "date": "2026-11-30",
+      "displayDate": "Mon · Nov 30",
+      "domain": "Product Thinking",
+      "hook": "A rising score can hide a failing system.",
+      "format": "carousel",
+      "insight": {
+        "title": "When the target eats the signal",
+        "paras": [
+          "A bank wanted customers to use more of its products. Employees were pushed to hit sales targets; some opened accounts without customers’ consent so the numbers would rise. The CFPB documented the sales goals, incentives, and unauthorized accounts in its 2016 enforcement action. ([consumerfinance.gov](https://www.consumerfinance.gov/archive/newsroom/consumer-financial-protection-bureau-fines-wells-fargo-100-million-widespread-illegal-practice-secretly-opening-unauthorized-accounts/?trk=article-ssr-frontend-pulse_little-text-block&utm_source=openai))",
+          "This is Goodhart’s law: a useful measure can become a poor signal when people are rewarded for hitting it. It’s a heuristic about incentives, not an iron rule; the risk grows when a proxy is narrow, high-stakes, and easy to game. ([pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC7901608/?utm_source=openai))"
+        ],
+        "visualSvg": "<svg viewBox='0 0 560 320' xmlns='http://www.w3.org/2000/svg'><rect width='560' height='320' rx='22' fill='#1b1e30'/><text x='28' y='38' fill='#eceef7' font-size='19' font-family='sans-serif' font-weight='700'>When the proxy becomes the prize</text><rect x='28' y='76' width='142' height='64' rx='12' fill='#30344a'/><text x='99' y='103' text-anchor='middle' fill='#eceef7' font-size='15' font-family='sans-serif'>Real outcome</text><text x='99' y='124' text-anchor='middle' fill='#9ba0b8' font-size='12' font-family='sans-serif'>customer value</text><path d='M170 108 H217' stroke='#5fd4c4' stroke-width='3'/><path d='M209 100 L219 108 L209 116' fill='none' stroke='#5fd4c4' stroke-width='3'/><rect x='222' y='76' width='142' height='64' rx='12' fill='#30344a'/><text x='293' y='103' text-anchor='middle' fill='#eceef7' font-size='15' font-family='sans-serif'>Proxy metric</text><text x='293' y='124' text-anchor='middle' fill='#e8b84b' font-size='12' font-family='sans-serif'>accounts opened</text><path d='M364 108 H410' stroke='#ff7a6e' stroke-width='3'/><path d='M402 100 L412 108 L402 116' fill='none' stroke='#ff7a6e' stroke-width='3'/><rect x='414' y='76' width='118' height='64' rx='12' fill='#432f3a'/><text x='473' y='103' text-anchor='middle' fill='#eceef7' font-size='14' font-family='sans-serif'>Gaming</text><text x='473' y='124' text-anchor='middle' fill='#ff7a6e' font-size='12' font-family='sans-serif'>signal breaks</text><path d='M473 143 V190 H293 V150' fill='none' stroke='#a48bfa' stroke-width='2' stroke-dasharray='5 5'/><text x='293' y='215' text-anchor='middle' fill='#a48bfa' font-size='13' font-family='sans-serif'>Reward the proxy → behavior shifts → proxy loses meaning</text><rect x='92' y='245' width='376' height='44' rx='12' fill='#263b3b'/><text x='280' y='273' text-anchor='middle' fill='#5fd4c4' font-size='15' font-family='sans-serif'>Countercheck: did the real outcome improve?</text></svg>",
+        "visualCaption": "Once a proxy earns rewards, check whether it still tracks the outcome.",
+        "after": [
+          "In a planning session, a team celebrates tasks marked complete, but a key decision is still blocked. Pair the count with a check: did the work actually unblock the next step?",
+          "A support team tracks reply speed; fast replies can still leave customers stuck. Before raising the target, ask: what valuable behavior could this number accidentally reward?"
+        ]
+      },
+      "lab": {
+        "title": "Run the gaming test",
+        "paras": [
+          "A five-minute check can reveal whether your metric rewards the result—or just its easiest imitation."
+        ],
+        "exercise": "Write down one target you use. Ask, “If someone optimized only this number, what would they do that harms the real goal?” Add one independent outcome check."
+      },
+      "masters": null,
+      "steal": {
+        "line": "Measure the result. Audit the shortcut.",
+        "paras": [
+          "Use this when a team proposes a new target or raises the stakes on an old one."
+        ],
+        "example": [
+          "“We can track tasks closed, but let’s also check whether the decision they support is actually unblocked.”"
+        ]
+      }
+    },
+    {
       "date": "2026-11-28",
       "displayDate": "Sat · Nov 28",
       "domain": "Conversation",
@@ -1390,44 +1427,6 @@
         ],
         "example": [
           "In a strategy memo: “My prediction is that onboarding speed will drive most Daisy 1 adoption this quarter. My bet is we dedicate one designer and one engineer to it until the next review.”"
-        ]
-      }
-    },
-    {
-      "date": "2026-09-29",
-      "displayDate": "Tue · Sep 29",
-      "domain": "Storytelling",
-      "hook": "Make every update a before-and-after story",
-      "insight": {
-        "title": "The Micro Before/After",
-        "paras": [
-          "The simplest story structure you can use in everyday work is the <em>Micro Before/After</em>: one sentence on how things were, one on what you changed, one on what’s true now. It’s a tiny narrative arc that makes even a dry project update feel like progress instead of noise. The model: <strong>Before → Change → After</strong>. When you speak this way, people instantly see stakes, motion, and why your work matters.",
-          "Example in a Daisy 1 check-in: “Before, teams were losing track of handoffs. We added a single shared timeline. Now everyone sees blockers in one place.” Three beats, no fluff, but it lands as a story your listener can repeat."
-        ],
-        "visualSvg": "<svg viewBox='0 0 560 320' xmlns='http://www.w3.org/2000/svg'><rect width='560' height='320' fill='#1b1e30'/><line x1='60' y1='220' x2='500' y2='220' stroke='#9ba0b8' stroke-width='2' stroke-linecap='round'/><circle cx='120' cy='220' r='14' fill='#ff7a6e'/><circle cx='280' cy='150' r='14' fill='#e8b84b'/><circle cx='440' cy='110' r='14' fill='#5fd4c4'/><path d='M120 220 Q 200 160 280 150 T 440 110' fill='none' stroke='#eceef7' stroke-width='3'/><text x='108' y='250' fill='#9ba0b8' font-size='12'>Before</text><text x='262' y='170' fill='#9ba0b8' font-size='12'>Change</text><text x='426' y='132' fill='#9ba0b8' font-size='12'>After</text></svg>",
-        "visualCaption": "Three beats on one line: Before → Change → After.",
-        "after": [
-          "Today, take one StoryOS or strategy agent update and rewrite it into a single Micro Before/After sentence you could drop into a client or team conversation."
-        ]
-      },
-      "lab": {
-        "title": "30-Second Story Update",
-        "paras": [
-          "This skill matters because people remember short stories, not status blobs."
-        ],
-        "exercise": "Pick one thing you shipped this week. Out loud, fill in these exact blanks: “Before, _____. We changed _____. Now _____.” Keep it under 30 seconds. Then send a quick voice note or Loom using that line to explain the change to a collaborator."
-      },
-      "masters": null,
-      "interactive": {
-        "title": "Choose the update people will remember"
-      },
-      "steal": {
-        "line": "“Before, it worked like this. We changed one thing. Now it works like this.”",
-        "paras": [
-          "Use this line as a skeleton any time you explain progress: in a planning session, on a Daisy 1 roadmap call, or in a strategy memo. Plug in your specifics and stop there—no extra backstory unless they ask."
-        ],
-        "example": [
-          "In a quarterly planning review: “Before, each team kept its own spreadsheet. We changed to a single Daisy 1 board. Now everyone sees priorities and dependencies in one place.”"
         ]
       }
     }
