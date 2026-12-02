@@ -1,6 +1,42 @@
 {
   "editions": [
     {
+      "date": "2026-12-02",
+      "displayDate": "Wed · Dec 2",
+      "domain": "Decision-Making",
+      "hook": "The shortcut can make everyone slower.",
+      "format": "carousel",
+      "insight": {
+        "title": "When a shortcut jams the system",
+        "paras": [
+          "On Earth Day 1990, New York closed 42nd Street. A New York Times report said feared gridlock never came and traffic flow improved—but that episode alone doesn’t prove why. In 1968, mathematician Dietrich Braess described a formal model of a more surprising mechanism: adding a free link can make everyone’s self-interested route choice slower. In the classic 4,000-driver example, trips take 65 minutes without the link and 80 with it. Caveat: this is a conditional model, not a claim that every shortcut backfires."
+        ],
+        "visualSvg": "<svg viewBox='0 0 560 320' xmlns='http://www.w3.org/2000/svg'><rect width='560' height='320' rx='18' fill='#1b1e30'/><text x='28' y='34' fill='#eceef7' font-size='19' font-weight='700'>Braess’s formal model · 4,000 drivers</text><g stroke='#9ba0b8' stroke-width='3' fill='none'><path d='M92 142 L215 82 L345 142 L468 82'/><path d='M92 142 L215 202 L345 142 L468 202'/></g><path d='M215 82 L345 142' stroke='#5fd4c4' stroke-width='4'/><g fill='#1b1e30' stroke='#eceef7' stroke-width='2'><circle cx='92' cy='142' r='18'/><circle cx='215' cy='82' r='18'/><circle cx='345' cy='142' r='18'/><circle cx='468' cy='142' r='18'/></g><g fill='#eceef7' font-size='13' text-anchor='middle'><text x='92' y='147'>S</text><text x='215' y='87'>A</text><text x='345' y='147'>B</text><text x='468' y='147'>T</text></g><g fill='#e8b84b' font-size='13' text-anchor='middle'><text x='153' y='94'>x/100</text><text x='406' y='94'>45 min</text><text x='153' y='208'>45 min</text><text x='406' y='208'>y/100</text></g><text x='280' y='119' fill='#5fd4c4' font-size='12' text-anchor='middle'>added link: 0</text><path d='M28 236 H532' stroke='#41455d'/><text x='38' y='263' fill='#9ba0b8' font-size='14'>No link · 2,000 on each route</text><text x='522' y='263' fill='#5fd4c4' font-size='15' font-weight='700' text-anchor='end'>65 min</text><text x='38' y='294' fill='#9ba0b8' font-size='14'>Link added · all take the shortcut</text><text x='522' y='294' fill='#ff7a6e' font-size='15' font-weight='700' text-anchor='end'>80 min</text></svg>",
+        "visualCaption": "Braess’s 1968 model: individual route choices can worsen shared travel time.",
+        "after": [
+          "A planning group adds a proposed urgent-work bypass to speed decisions, but every request now lands with the same reviewer. Before adopting it, ask: if everyone chooses this route, where does the new queue form?",
+          "In a Daisy 1 planning session, a team considers a shortcut for exceptions; the concern is that it may send more work to one person. Trace where requests would move, then test whether total delay falls—not just the local wait."
+        ]
+      },
+      "lab": {
+        "title": "Map the rerouting",
+        "paras": [
+          "A local improvement can shift congestion somewhere less visible."
+        ],
+        "exercise": "Take one proposed fast lane in your work. Draw what it bypasses and where its users go next. Ask: “If everyone takes this route, what gets slower?”"
+      },
+      "masters": null,
+      "steal": {
+        "line": "Optimize the whole route, not the shortcut.",
+        "paras": [
+          "When a new option looks faster, check how people will respond once it exists. The useful measure is total time through the system, not speed at one step."
+        ],
+        "example": [
+          "“Before we add the bypass, let’s trace where everyone’s work goes next—and check whether end-to-end delay actually drops.”"
+        ]
+      }
+    },
+    {
       "date": "2026-11-30",
       "displayDate": "Mon · Nov 30",
       "domain": "Product Thinking",
@@ -1393,41 +1429,6 @@
         "poster": "assets/video-scenes/true-fans-pilot/scene-01-attention.png",
         "duration": "60 seconds",
         "captions": true
-      }
-    },
-    {
-      "date": "2026-10-01",
-      "displayDate": "Thu · Oct 1",
-      "domain": "Decision-Making",
-      "hook": "Use the Two-Bet Rule on every choice",
-      "insight": {
-        "title": "The Two-Bet Rule",
-        "paras": [
-          "Most decisions feel fuzzy because you’re mixing two questions: “What might happen?” and “What am I actually betting on?” The Two-Bet Rule separates them. First bet: your <strong>prediction</strong> — what you think is most likely. Second bet: your <strong>willingness</strong> — what you’re willing to stake time, money, or reputation on right now.",
-          "In a Daisy 1 or strategy agent discussion, you say: “Prediction: X will matter most this quarter. Bet: I’m willing to put Y% of our focus on it.” Once those are explicit, tradeoffs get clearer, disagreement is cleaner, and you can revisit the bet later without ego: the prediction can be wrong while the bet was still rational at the time."
-        ],
-        "visualSvg": "<svg viewBox='0 0 560 320' xmlns='http://www.w3.org/2000/svg'><rect width='560' height='320' fill='#1b1e30'/><rect x='60' y='80' width='180' height='160' rx='12' fill='#eceef7'/><rect x='320' y='80' width='180' height='160' rx='12' fill='#eceef7' opacity='0.7'/><text x='150' y='155' text-anchor='middle' fill='#1b1e30' font-size='18'>Prediction</text><text x='410' y='155' text-anchor='middle' fill='#1b1e30' font-size='18'>Bet</text><line x1='250' y1='160' x2='320' y2='160' stroke='#e8b84b' stroke-width='3' stroke-dasharray='4 4'/><circle cx='285' cy='160' r='6' fill='#ff7a6e'/><text x='280' y='200' text-anchor='middle' fill='#9ba0b8' font-size='12'>gap to clarify</text></svg>",
-        "visualCaption": "Pull prediction and bet apart so decisions sharpen.",
-        "after": [
-          "Today, when you write a quick quarterly planning note, add two bullets: “My prediction is…” and “My bet is…”, then invite one person to challenge either one."
-        ]
-      },
-      "lab": {
-        "title": "Say Your Bet Out Loud",
-        "paras": [
-          "Stating the bet forces you to choose a level of commitment instead of hiding in maybes."
-        ],
-        "exercise": "Pick one live choice (feature priority in Daisy 1, focus for StoryOS, or a consulting proposal). In your next message or meeting, say: “Just to be explicit — my prediction is A. My bet is we put B% of our attention here for the next two weeks.” Then ask: “If you disagree, is it with the prediction, the bet, or both?”"
-      },
-      "masters": null,
-      "steal": {
-        "line": "Always separate what you think from what you’ll stake.",
-        "paras": [
-          "Use the Two-Bet Rule on one decision today, even a small one, and notice how it changes the conversation and your own confidence."
-        ],
-        "example": [
-          "In a strategy memo: “My prediction is that onboarding speed will drive most Daisy 1 adoption this quarter. My bet is we dedicate one designer and one engineer to it until the next review.”"
-        ]
       }
     }
   ]
