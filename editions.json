@@ -1,6 +1,42 @@
 {
   "editions": [
     {
+      "date": "2026-12-04",
+      "displayDate": "Fri · Dec 4",
+      "domain": "AI",
+      "hook": "A polished demo can price out the truth.",
+      "format": "carousel",
+      "insight": {
+        "title": "When only sellers know quality",
+        "paras": [
+          "In a 1970 paper, economist George Akerlof modeled used cars whose sellers know more about quality than buyers. Buyers offer a price based on the average; owners of better cars may leave, lowering the pool’s average quality and buyers’ offers again. This is the <strong>lemons problem</strong>, a formal economic model of adverse selection—not a claim that every market collapses. Reliable tests, warranties, or other quality signals can interrupt the cycle. ([academic.oup.com](https://academic.oup.com/qje/article/84/3/488/1896241?utm_source=openai))"
+        ],
+        "visualSvg": "<svg viewBox='0 0 560 320' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arrow' markerWidth='8' markerHeight='8' refX='6' refY='3' orient='auto'><path d='M0,0 L0,6 L7,3 z' fill='#e8b84b'/></marker></defs><rect width='560' height='320' rx='20' fill='#1b1e30'/><text x='28' y='34' fill='#eceef7' font-size='17' font-family='sans-serif' font-weight='700'>LEMONS PROBLEM · FORMAL ECONOMIC MODEL</text><g fill='#1b1e30' stroke='#5fd4c4' stroke-width='2'><rect x='28' y='66' width='210' height='78' rx='12'/><rect x='322' y='66' width='210' height='78' rx='12'/><rect x='322' y='184' width='210' height='78' rx='12'/><rect x='28' y='184' width='210' height='78' rx='12'/></g><g fill='#eceef7' font-family='sans-serif' font-size='16' text-anchor='middle'><text x='133' y='101'><tspan x='133'>Buyers cannot see</tspan><tspan x='133' dy='21'>true quality</tspan></text><text x='427' y='101'><tspan x='427'>They offer an</tspan><tspan x='427' dy='21'>average price</tspan></text><text x='427' y='219'><tspan x='427'>Better-quality</tspan><tspan x='427' dy='21'>sellers exit</tspan></text><text x='133' y='219'><tspan x='133'>Average quality</tspan><tspan x='133' dy='21'>falls</tspan></text></g><g stroke='#e8b84b' stroke-width='3' fill='none' marker-end='url(#arrow)'><path d='M245 105 H309'/><path d='M427 151 V171'/><path d='M315 223 H251'/><path d='M133 178 V158'/></g><text x='280' y='294' fill='#ff7a6e' font-size='15' font-family='sans-serif' text-anchor='middle'>Lower expected value can push offers down again</text></svg>",
+        "visualCaption": "When quality is hidden, average-based offers can drive better options out.",
+        "after": [
+          "A team comparing AI agents sees flawless demos on clean prompts, so every option looks alike. Have each agent handle the same messy, representative cases and inspect failures before choosing a pilot.",
+          "When proposals hide how a consultant works, request a sample tied to your actual constraints. What credible signal would let the strongest options remain in your pool?"
+        ]
+      },
+      "lab": {
+        "title": "Ask for a signal, not a promise",
+        "paras": [
+          "A shared test makes hidden differences easier to see."
+        ],
+        "exercise": "Choose one decision where the other side knows more. In under five minutes, write three realistic test cases and ask: “Can we compare every option on these same cases, including where each one fails?”"
+      },
+      "masters": null,
+      "steal": {
+        "line": "When quality is hidden, make proof part of the offer.",
+        "paras": [
+          "Use a common test before you commit, and look at failures as carefully as successes."
+        ],
+        "example": [
+          "“Run the same three messy cases on each option; show me where it breaks.”"
+        ]
+      }
+    },
+    {
       "date": "2026-12-02",
       "displayDate": "Wed · Dec 2",
       "domain": "Decision-Making",
@@ -1338,94 +1374,6 @@
       "storyVideo": {
         "title": "What if the snag became the fastener?",
         "src": "assets/videos/2026-10-07/story.mp4",
-        "poster": "assets/video-scenes/true-fans-pilot/scene-01-attention.png",
-        "duration": "60 seconds",
-        "captions": true
-      }
-    },
-    {
-      "date": "2026-10-03",
-      "displayDate": "Sat · Oct 03",
-      "domain": "Creator Economics",
-      "hook": "You may need fewer fans than you think",
-      "format": "video",
-      "insight": {
-        "title": "1,000 True Fans",
-        "paras": [
-          "Kevin Kelly’s <em>1,000 True Fans</em> is a creator-economics heuristic, not a promise. The simple idea: a smaller group that keeps buying and sharing can matter more than a huge group that only scrolls past.",
-          "Here is one example. You want to earn $100,000. Each loyal supporter brings $100 in profit over the year. <strong>1,000 people × $100 = $100,000.</strong> That is why the example says 1,000 fans. Your real number may be different."
-        ],
-        "visualSvg": "<svg viewBox='0 0 560 320' xmlns='http://www.w3.org/2000/svg'><rect width='560' height='320' fill='#1b1e30'/><text x='280' y='54' text-anchor='middle' fill='#9ba0b8' font-size='15' font-family='system-ui'>ONE SIMPLE EXAMPLE</text><g transform='translate(42 92)'><rect width='140' height='94' rx='18' fill='#262a42'/><text x='70' y='42' text-anchor='middle' fill='#e8b84b' font-size='30' font-family='system-ui'>1,000</text><text x='70' y='70' text-anchor='middle' fill='#eceef7' font-size='15' font-family='system-ui'>supporters</text></g><text x='215' y='147' text-anchor='middle' fill='#5fd4c4' font-size='32' font-family='system-ui'>×</text><g transform='translate(248 92)'><rect width='120' height='94' rx='18' fill='#262a42'/><text x='60' y='42' text-anchor='middle' fill='#5fd4c4' font-size='30' font-family='system-ui'>$100</text><text x='60' y='70' text-anchor='middle' fill='#eceef7' font-size='15' font-family='system-ui'>profit each</text></g><text x='402' y='147' text-anchor='middle' fill='#ff7a6e' font-size='32' font-family='system-ui'>=</text><g transform='translate(430 92)'><rect width='104' height='94' rx='18' fill='#e8b84b'/><text x='52' y='42' text-anchor='middle' fill='#1b1e30' font-size='24' font-family='system-ui'>$100K</text><text x='52' y='70' text-anchor='middle' fill='#1b1e30' font-size='14' font-family='system-ui'>goal</text></g><text x='280' y='242' text-anchor='middle' fill='#eceef7' font-size='18' font-family='system-ui'>A smaller loyal group can be enough.</text><text x='280' y='276' text-anchor='middle' fill='#9ba0b8' font-size='14' font-family='system-ui'>Your numbers may be different.</text></svg>",
-        "visualCaption": "One thousand supporters times one hundred dollars each reaches a one-hundred-thousand-dollar goal.",
-        "after": [
-          "For Daily Insight, do not only count views. Count who comes back, finishes a lesson, saves it, replies, or shares it.",
-          "For a paid project, start with one goal and one honest estimate of the profit from each loyal customer. The point is to see whether you need millions of strangers—or a smaller group you serve very well."
-        ]
-      },
-      "lab": {
-        "title": "Try It With Ten People",
-        "paras": [
-          "Use tiny numbers first so the idea is easy to see."
-        ],
-        "exercise": "Imagine a $1,000 goal. If ten loyal people each bring $100 in profit, you reach it: 10 × $100 = $1,000. Now swap in one real goal from your work. Keep only one example on the page."
-      },
-      "masters": null,
-      "storyVideoPlan": {
-        "style": "Warm editorial storybook animation with hand-painted gouache and risograph texture, bold cobalt, amber, coral and teal shapes, one recurring adult protagonist named Maya, no photorealism, no logos, no spoken characters",
-        "narration": "Maya has fifty thousand followers, but her studio struggles to pay bills. Most people tap like and move on. They never buy. They never come back. The big number does not keep her studio open. A smaller group acts differently. They return, buy a workshop, tell a friend, and support Maya again. That loyal group, not the giant crowd, is the engine. This idea is called One Thousand True Fans. It is a rule of thumb, not magic. Here is the simple math. Maya wants to earn one hundred thousand dollars this year. If each loyal supporter brings one hundred dollars in profit, then one thousand supporters bring one hundred thousand dollars. One thousand people, times one hundred dollars each, equals her goal. That is all the math means. Your number may be different. For Daily Insight, forget follower count. Watch who returns, finishes a lesson, saves it, replies, or shares it. Build for those people. Make something they would notice, use, and miss if it disappeared. Depth first. Reach second.",
-        "blocks": [
-          {
-            "narration": "Maya has fifty thousand followers, but her studio struggles to pay the bills. Most people scroll past her work and never come back.",
-            "prompt": "Vertical 9:16 warm editorial storybook animation matching the supplied Maya reference exactly: adult woman with short dark curly bob, teal sweater, ochre trousers, cobalt-amber-coral-teal gouache and risograph texture. Exactly five hard-cut shots, about two seconds each, with motion from frame one. Shot 1 WIDE: Maya works at a warm creative studio desk while a huge cloud of tiny follower dots swirls above her phone. Shot 2 HIGH ANGLE: unpaid bills slide across the desk as the follower cloud keeps growing. Shot 3 CLOSE-UP: the phone counter races upward while Maya's worried eyes reflect it. Shot 4 LOW ANGLE: the enormous counter shadow overwhelms the small studio. Shot 5 MEDIUM: Maya lowers the phone and looks toward a small glowing circle offscreen. Characters emote and gesture but never talk; no lip sync, no readable text, no logos."
-          },
-          {
-            "narration": "A smaller group returns, buys a workshop, tells a friend, and supports her again. That loyal group, not the giant crowd, is the engine.",
-            "prompt": "Vertical 9:16 continuation in the identical warm gouache-risograph editorial storybook world and identical Maya character. Exactly five hard-cut shots, about two seconds each, all moving from frame one. Shot 1 MEDIUM: a small circle of diverse adult supporters enters Maya's studio carrying sketchbooks. Shot 2 CLOSE-UP: hands exchange workshop tickets and handmade prints. Shot 3 OVERHEAD: the same supporters return around a round table month after month as calendar pages flip. Shot 4 SIDE ANGLE: one supporter enthusiastically brings a friend into the circle. Shot 5 WIDE: the small circle glows brightly while the distant follower cloud fades. Characters gesture but never talk; no lip sync, no readable text, no logos."
-          },
-          {
-            "narration": "This idea is called One Thousand True Fans. It is not magic or a promise. It asks how many loyal supporters you actually need.",
-            "prompt": "Vertical 9:16 continuation in the identical warm gouache-risograph editorial storybook style. Exactly five hard-cut shots, about two seconds each, immediate motion. Shot 1 MACRO: one glowing supporter token pulses in Maya's hand. Shot 2 TOP-DOWN: many warm tokens ripple outward into an organized ring. Shot 3 WIDE: the ring resolves into a symbolic crowd of one thousand lights around Maya's studio. Shot 4 HIGH ANGLE: a glittering magic-wand shortcut appears, cracks, and dissolves to show this is not magic. Shot 5 MEDIUM: Maya calmly weighs the glowing supporter ring against a faded viral rocket symbol. Characters gesture but never talk; no lip sync, no readable text, no logos."
-          },
-          {
-            "narration": "Maya wants to earn one hundred thousand dollars this year. If each supporter brings one hundred dollars in profit, she needs one thousand supporters.",
-            "prompt": "Vertical 9:16 continuation in the identical warm editorial storybook animation. Exactly five hard-cut shots, about two seconds each, motion from frame one. Shot 1 OVERHEAD: Maya places a large gold income token above a hand-drawn division line. Shot 2 MACRO: a coral supporter-value token slides beneath the line. Shot 3 SIDE ANGLE: the tokens click into a simple mechanical calculator. Shot 4 CLOSE-UP: the machine releases ten neat bundles of one hundred glowing supporter lights. Shot 5 WIDE: one thousand lights form a stable warm bridge supporting Maya's studio. Characters gesture but never talk; no lip sync, no readable text or numerals, no logos."
-          },
-          {
-            "narration": "One hundred dollars from each of one thousand people adds up to one hundred thousand dollars. If each person brings less, she needs more.",
-            "prompt": "Vertical 9:16 continuation in the identical warm gouache-risograph storybook world. Exactly five hard-cut shots, about two seconds each, immediate motion. Shot 1 CLOSE-UP: the coral value token visibly shrinks in Maya's palm. Shot 2 LOW ANGLE: the calculator gears spin much faster. Shot 3 WIDE: the supporter-light bridge stretches five times farther across the studio. Shot 4 TOP-DOWN: four tactile levers for value, margin, return visits, and direct connection slide to different positions. Shot 5 MEDIUM: Maya adjusts one lever and watches the required crowd expand and contract. Characters gesture but never talk; no lip sync, no readable text, no logos."
-          },
-          {
-            "narration": "For Daily Insight, count who returns, finishes a lesson, saves it, replies, or shares it. Build for those people. Depth first. Reach second.",
-            "prompt": "Vertical 9:16 finale in the identical warm editorial storybook animation and identical Maya character. Exactly five hard-cut shots, about two seconds each, moving immediately. Shot 1 CLOSE-UP: Maya swipes through a Daily Insight-like lesson on a generic phone with illustrated cards and no readable interface text. Shot 2 OVERHEAD: learner tokens return, finish a path, save a card, reply, and invite another token through clear pictograms. Shot 3 MEDIUM: those actions feed a warm circular flywheel around the phone. Shot 4 WIDE: the flywheel strengthens a small deep-rooted tree while a giant shallow follower cloud blows away. Shot 5 CLOSE-UP: Maya smiles, pockets the phone, and the rooted learning circle glows behind her. Characters gesture but never talk; no lip sync, no readable text, no logos."
-          }
-        ],
-        "generation": {
-          "provider": "Higgsfield API",
-          "maximumConfiguredCostUsd": 7.8,
-          "paidRetries": 0,
-          "requestIds": [
-            "93e65415-1f61-4204-9205-47cac7d4bbb5",
-            "c362c4e8-07cd-4520-a496-6ef9659980c2",
-            "87e2fa95-eaba-4e1b-b0fc-1fffa5236903",
-            "236a658c-0296-4f4d-a67b-1f85cda48122",
-            "55ac37ca-b531-456f-8600-6c1f0f0e690d",
-            "8c9d1fc7-73f0-46bf-9dc7-27d52f948dee"
-          ],
-          "status": "published"
-        }
-      },
-      "steal": {
-        "line": "Build for depth before you buy reach.",
-        "paras": [
-          "Use this whenever a growth discussion jumps straight to follower counts. It redirects the conversation toward value per person and the behaviors that reveal durable demand."
-        ],
-        "example": [
-          "In a Daily Insight review: “Before we chase more reach, which signal proves the people already here are returning, finishing, saving, replying, or referring?”"
-        ]
-      },
-      "storyVideo": {
-        "title": "You may need fewer fans than you think",
-        "src": "assets/videos/2026-10-03/story.mp4",
         "poster": "assets/video-scenes/true-fans-pilot/scene-01-attention.png",
         "duration": "60 seconds",
         "captions": true
