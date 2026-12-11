@@ -1,6 +1,42 @@
 {
   "editions": [
     {
+      "date": "2026-12-10",
+      "displayDate": "Thu · Dec 10",
+      "domain": "Decision-Making",
+      "hook": "Your plan is not its own evidence.",
+      "format": "carousel",
+      "insight": {
+        "title": "Borrow a forecast from reality",
+        "paras": [
+          "In 2004, the UK Department for Transport adopted a way to estimate major transport projects by looking beyond each project's own plan to outcomes from comparable completed projects. Kahneman and Lovallo called the contrast the <strong>inside and outside views</strong>: a project’s details versus the record of its reference class. Reference class forecasting turns that outside view into a method: find comparable cases, examine their outcome distribution, then place your estimate within it. It is an evidence-based forecasting method—not a guarantee. The class must fit, and real differences in scope still matter. ([gov.uk](https://www.gov.uk/government/publications/optimism-bias-and-contingency-at-homes-england/optimism-bias-and-contingency-at-homes-england-accessible-version?utm_source=openai))"
+        ],
+        "visualSvg": "<svg viewBox='0 0 560 320' xmlns='http://www.w3.org/2000/svg'><rect width='560' height='320' rx='18' fill='#1b1e30'/><text x='28' y='42' fill='#eceef7' font-size='19' font-family='Arial' font-weight='700'>Reference-class forecast</text><text x='28' y='72' fill='#9ba0b8' font-size='13' font-family='Arial'>Illustrative outcomes from comparable projects</text><path d='M70 225 C145 220 173 105 281 102 C385 100 412 221 490 225' fill='none' stroke='#5fd4c4' stroke-width='5'/><path d='M70 225 H490' stroke='#9ba0b8' stroke-width='2'/><path d='M179 225 V170' stroke='#ff7a6e' stroke-width='3' stroke-dasharray='6 5'/><text x='125' y='155' fill='#ff7a6e' font-size='13' font-family='Arial'>Your plan</text><path d='M352 225 V104' stroke='#e8b84b' stroke-width='4'/><circle cx='352' cy='104' r='6' fill='#e8b84b'/><text x='315' y='91' fill='#e8b84b' font-size='13' font-family='Arial'>Chosen percentile</text><text x='74' y='255' fill='#9ba0b8' font-size='12' font-family='Arial'>Faster / lower</text><text x='413' y='255' fill='#9ba0b8' font-size='12' font-family='Arial'>Slower / higher</text><text x='70' y='292' fill='#eceef7' font-size='14' font-family='Arial'>Comparable cases → distribution → calibrated estimate</text></svg>",
+        "visualCaption": "Choose a risk percentile from comparable outcomes; adjust only for real differences.",
+        "after": [
+          "In a quarterly-planning session, a team expects a new initiative to take four weeks. They compare similar past efforts, see that most took longer, and revise the estimate before commitments harden.",
+          "For a product decision, compare expected adoption with launches that had similar audiences and distribution—not just the most exciting success. Ask: what happened in the closest comparable cases?"
+        ]
+      },
+      "lab": {
+        "title": "Build a tiny reference class",
+        "paras": [
+          "A handful of relevant past cases can expose optimism hidden inside a polished plan."
+        ],
+        "exercise": "Take one estimate you need today. List five genuinely similar past efforts and how long each took. Say: “Our plan says __; comparable cases suggest __. What makes this one different?”"
+      },
+      "masters": null,
+      "steal": {
+        "line": "Forecast from the family, not the favorite.",
+        "paras": [
+          "Use the closest honest comparison set, then explain any adjustment instead of quietly trusting your best-case scenario."
+        ],
+        "example": [
+          "“Before we lock the date, what did the last few efforts like this actually take?”"
+        ]
+      }
+    },
+    {
       "date": "2026-12-08",
       "displayDate": "Tue · Dec 8",
       "domain": "Storytelling",
@@ -1120,119 +1156,6 @@
         "example": [
           "“You said the handoff felt harder than expected. Which part surprised you most?”"
         ]
-      }
-    },
-    {
-      "date": "2026-10-11",
-      "displayDate": "Sun · Oct 11",
-      "domain": "Product Thinking",
-      "hook": "The machine became useful when it learned to stop.",
-      "format": "video",
-      "storyVideoPlan": {
-        "theme": {
-          "id": "pastel-shape-lab",
-          "label": "Pastel Shape Lab"
-        },
-        "style": "Playful 2D pastel shape choreography with peach, mint, lilac and navy, simple geometric characters and objects, kinetic transformations that make cause and effect visible, one recurring adult protagonist, no photorealism, no logos, and no generated text",
-        "narration": "Can stopping a machine make a workshop faster? Sakichi Toyoda wanted better cloth, but broken threads turned powered looms into waste machines. Each snapped thread left holes in growing cloth. Someone had to watch constantly, then race to stop the loom before damage spread. Toyoda added a device that stopped the loom when thread broke. Now the machine watched itself. That reversal became a principle called jidoka. The stopped loom needed attention; the others kept weaving. Workers could tend several machines instead of watching one. Stopping freed people to act. But stopping didn't mend the thread. Someone still had to repair it. The device contained the fault; people made safe weaving possible again. Clean cloth rolled out without constant watching. Before your software repeats a task, ask: what fault must make it stop and call you?",
-        "blocks": [
-          {
-            "narration": "Can stopping a machine make a workshop faster? Sakichi Toyoda wanted better cloth, but broken threads turned powered looms into waste machines.",
-            "prompt": "Ten-second vertical 9:16 animation using the exact global Pastel Shape Lab style. Recurring protagonist throughout: adult Japanese inventor Sakichi Toyoda, peach geometric face, short navy hair, navy work jacket, mint trousers. Establish a simplified historical weaving workshop; mechanical details are schematic, not a claimed engineering reconstruction. Characters gesture but never talk. Motion begins on frame one. Exactly five hard-cut shots, each approximately two seconds: 1) Extreme close-up: a mint loom shuttle moves rapidly through taut peach threads, producing an intact lilac strip. 2) Medium side view: Toyoda checks the smooth cloth and gestures for the powered loom to continue. 3) Macro: one peach thread snaps while the shuttle keeps moving. 4) Overhead: missing-thread gaps spread along the advancing cloth; use actual holes, not decorative discoloration. 5) Low wide shot: damaged cloth spills toward Toyoda's feet while intact cloth remains visibly shorter. No generated text, numbers, logos, subtitles, lip movement, or dialogue; captions are added separately."
-          },
-          {
-            "narration": "Each snapped thread left holes in growing cloth. Someone had to watch constantly, then race to stop the loom before damage spread.",
-            "prompt": "Ten-second vertical 9:16 animation in the exact same Pastel Shape Lab world, workshop, loom design, palette, and recurring adult Toyoda character. Characters gesture but never talk. Start with moving cloth on frame one. Exactly five hard-cut shots of approximately two seconds: 1) Tight tracking shot: the same damaged strip lengthens as the shuttle continues despite the broken thread. 2) Medium frontal view: Toyoda leans close, eyes following the thread path instead of doing other work. 3) Wide oblique view: he turns toward a neighboring loom; the first loom continues producing gaps behind him. 4) Close-up: he notices the damage and reaches urgently for the manual stop lever. 5) Overhead: his hand stops the mechanism, but a long defective strip already lies on the floor; the nearby loom still requires attention. Show the cost of constant watching through his movement, not alarm icons. No generated text, logos, dialogue, or lip movement."
-          },
-          {
-            "narration": "Toyoda added a device that stopped the loom when thread broke. Now the machine watched itself. That reversal became a principle called jidoka.",
-            "prompt": "Ten-second vertical 9:16 animation in the identical Pastel Shape Lab workshop with the same adult Toyoda and consistent geometric loom. Characters gesture but never talk. This is the decisive reversal, visible before the narration names the principle. Motion starts immediately. Exactly five hard-cut shots of approximately two seconds: 1) Close-up: Toyoda slides a simplified stop linkage into the moving loom's thread path; establish taut thread holding a small navy sensing arm in position. 2) Macro: the thread snaps, the arm drops, and the connected stop linkage engages; show one continuous causal action. 3) Side close-up: the shuttle stops and cloth advancement halts before a long damaged strip can form. 4) Medium: Toyoda, facing another task rather than watching the loom, turns toward the stopped machine. 5) Wide: the neighboring loom keeps weaving while only the faulty loom stands still; Toyoda approaches calmly. Do not show the device repairing anything. No generated text, labels, logos, dialogue, or lip movement."
-          },
-          {
-            "narration": "The stopped loom needed attention; the others kept weaving. Workers could tend several machines instead of watching one. Stopping freed people to act.",
-            "prompt": "Ten-second vertical 9:16 animation in the same Pastel Shape Lab workshop, retaining the same adult Toyoda, loom geometry, colors, and stop linkage. Characters gesture but never talk. Motion begins with neighboring shuttles moving on frame one. Exactly five hard-cut shots, approximately two seconds each: 1) Wide: one faulty loom is stopped while two intact looms continue producing smooth cloth. 2) Overhead tracking: Toyoda walks directly to the stopped loom instead of pacing between machines to inspect every thread. 3) Close-up: he checks its visibly broken thread while neighboring fabric continues advancing in the background. 4) Medium side shot: he collects a replacement thread spool and tools; the faulty loom remains safely still without his hand holding its lever. 5) High wide shot: smooth cloth accumulates from the working looms while Toyoda has both hands free for repair. Make the change from surveillance to intervention unmistakable; do not imply a measured productivity percentage. No generated text, logos, dialogue, or lip movement."
-          },
-          {
-            "narration": "But stopping didn't mend the thread. Someone still had to repair it. The device contained the fault; people made safe weaving possible again.",
-            "prompt": "Ten-second vertical 9:16 animation using the same Pastel Shape Lab workshop, adult Toyoda, loom, thread path, and stop linkage. Characters gesture but never talk. Begin with active neighboring looms so the frame is moving even while the faulty loom stays stopped. Exactly five hard-cut shots of approximately two seconds: 1) Macro: the two ends of the broken thread remain separated beside the engaged stop linkage; nothing magically reconnects. 2) Medium: Toyoda attempts to move on, notices the stopped loom still cannot weave, and returns to it. 3) Tight overhead: his hands replace and rethread the broken strand through the simplified path. 4) Close-up: he checks that the thread is taut and correctly seated before resetting the stop linkage. 5) Side view: after his deliberate restart, the shuttle moves and a short intact strip emerges. Portray this as a schematic operating demonstration, not an undocumented historical incident; do not invent a specific root cause. No generated text, logos, dialogue, or lip movement."
-          },
-          {
-            "narration": "Clean cloth rolled out without constant watching. Before your software repeats a task, ask: what fault must make it stop and call you?",
-            "prompt": "Ten-second vertical 9:16 animation in the same Pastel Shape Lab world with the same adult Toyoda; characters gesture but never talk. Finish the historical problem before showing a clearly symbolic modern transfer. Motion begins on frame one. Exactly five hard-cut shots of approximately two seconds: 1) Close-up matching the opening cloth shot: the repaired loom now advances smooth, intact lilac fabric. 2) Wide matching the opening workshop: several looms weave clean cloth while Toyoda walks freely between useful tasks rather than staring at one machine. 3) Overhead hard cut to an abstract tabletop demonstration, not a historical computer: Toyoda gestures beside a software-copying metaphor in which complete geometric cards move toward a copying wheel. 4) Macro: a card missing its mint circle reaches a detector; the same visual stop-linkage action blocks it before the wheel can multiply it, and a peach indicator moves to summon attention. 5) Medium: Toyoda corrects the incomplete card, deliberately releases the gate, and complete cards flow again; preserve the clean cloth in the background as the resolved opening problem. The cards represent repeated software work, not a claimed Toyoda invention or an existing project feature. No generated text, interface labels, logos, dialogue, or lip movement."
-          }
-        ],
-        "qualityGate": {
-          "approved": true,
-          "draftModel": "gpt-6-luna",
-          "editorModel": "gpt-6.1-sol",
-          "editorPasses": 1,
-          "scores": {
-            "causalStory": 4,
-            "visibleReversal": 5,
-            "visualCausality": 5,
-            "endingPayoff": 4,
-            "spokenClarity": 5,
-            "applicationFit": 4,
-            "lessonValue": 4,
-            "postVideoValue": 5
-          }
-        },
-        "generation": {
-          "provider": "Higgsfield API",
-          "maximumConfiguredCostUsd": 3.9,
-          "paidRetries": 0,
-          "audioMode": "locked narration reference",
-          "theme": {
-            "id": "pastel-shape-lab",
-            "label": "Pastel Shape Lab"
-          },
-          "requestIds": [
-            "43c5f139-4900-44d4-a881-c3d88cca5e0e",
-            "f04dadfd-bff6-4783-a5d1-c1d0a6db51a6",
-            "d0986e43-06f2-491e-b922-2e8d4def9f9a",
-            "d13f6f7a-f3b7-446b-bd95-7baf2e4f286b",
-            "d4e81d0c-427f-4d4e-82c8-8656ebdfae7f",
-            "a8056e76-7b85-4827-9ee4-f827110dfb0c"
-          ],
-          "status": "published"
-        }
-      },
-      "insight": {
-        "title": "Automate detection, not just repetition",
-        "paras": [
-          "<strong>Jidoka</strong> is a Toyota production principle, not a universal law. ([global.toyota](https://global.toyota/en/company/vision-and-philosophy/production-system/?region=japan)) Define an observable fault; make it stop the affected process before more defective output escapes. ([toyota-global.com](https://www.toyota-global.com/company/history_of_toyota/75years/text/taking_on_the_automotive_business/chapter1/section1/item4.html)) This separates automatic detection from constant human watching, freeing attention for intervention. ([toyota-global.com](https://www.toyota-global.com/company/history_of_toyota/75years/text/taking_on_the_automotive_business/chapter1/section1/item4.html)) A person still investigates, corrects the problem, and verifies the restart. ([global.toyota](https://global.toyota/en/company/vision-and-philosophy/production-system/?region=japan))",
-          "<strong>Boundary:</strong> a detector catches only the faults it recognizes; passing its check does not prove everything is correct. Treat your check as a narrow guardrail. Historical provenance: Toyota's archive reproduces the 1905 loom manual's stopping and multi-machine operating features. ([toyota-global.com](https://www.toyota-global.com/company/history_of_toyota/75years/text/taking_on_the_automotive_business/chapter1/section1/item4.html))"
-        ],
-        "visualSvg": "",
-        "visualCaption": "",
-        "after": [
-          "For your strategy agent exploration, try this design: a builder wants sourced summaries, but a draft cites a missing document. Block release, repair the source, then rerun the check—do not multiply the draft.",
-          "For a batch contact import, reject records missing a required address before sending invitations. What observable failure should halt only the affected work?"
-        ]
-      },
-      "lab": {
-        "title": "Test the stop before the scale",
-        "paras": [
-          "A warning is not containment if copying continues."
-        ],
-        "exercise": "In four minutes, choose one repeated software task. Write: “If ___ fails, stop ___ before ___; resume only after ___ passes.” Introduce one harmless test fault. Check whether downstream output actually stops. If it merely raises a warning, revise the gate before scaling."
-      },
-      "masters": null,
-      "steal": {
-        "line": "If it needs constant watching, it isn't ready to scale.",
-        "paras": [
-          "Ask for a demonstrated stop, not a promise that someone will notice."
-        ],
-        "example": [
-          "“Show me what happens when the required source is missing. Does release stop, and what proves we can restart?”"
-        ]
-      },
-      "storyVideo": {
-        "title": "The machine became useful when it learned to stop.",
-        "src": "assets/videos/2026-10-11/story.mp4",
-        "poster": "assets/video-scenes/true-fans-pilot/scene-01-attention.png",
-        "duration": "60 seconds",
-        "captions": true
       }
     }
   ]
