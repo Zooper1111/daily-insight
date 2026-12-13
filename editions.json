@@ -1,6 +1,42 @@
 {
   "editions": [
     {
+      "date": "2026-12-12",
+      "displayDate": "Sat · Dec 12",
+      "domain": "Conversation",
+      "hook": "Don't make them guess whether it landed.",
+      "format": "carousel",
+      "insight": {
+        "title": "Spend effort together",
+        "paras": [
+          "In a documented figure-description study, one person tried to help a partner identify abstract shapes. Instead of polishing a perfect description, the speaker offered a tentative one and let the partner signal whether it was clear. Clark and Brennan used examples like this to explain <strong>grounding</strong>: people build shared understanding through contributions and evidence of understanding. Their <em>least collaborative effort</em> principle is a theory, not a guarantee: aim to minimize the work you both do, including the cost of misunderstandings and repairs. ([web.stanford.edu](https://web.stanford.edu/~clark/1990s/Clark%2C%20H.H.%20_%20Brennan%2C%20S.E.%20_Grounding%20in%20communication_%201991.pdf#page=8))"
+        ],
+        "visualSvg": "<svg viewBox='0 0 560 320' xmlns='http://www.w3.org/2000/svg'><rect width='560' height='320' rx='24' fill='#1b1e30'/><text x='280' y='38' text-anchor='middle' fill='#eceef7' font-family='Arial' font-size='20' font-weight='700'>Understanding is a shared loop</text><rect x='36' y='91' width='130' height='72' rx='14' fill='#34354b'/><text x='101' y='121' text-anchor='middle' fill='#eceef7' font-family='Arial' font-size='15'>Offer a</text><text x='101' y='143' text-anchor='middle' fill='#eceef7' font-family='Arial' font-size='15'>clear-enough idea</text><path d='M166 127 H211' stroke='#e8b84b' stroke-width='3'/><path d='M203 120 L212 127 L203 134' fill='none' stroke='#e8b84b' stroke-width='3'/><rect x='216' y='91' width='130' height='72' rx='14' fill='#263d46'/><text x='281' y='121' text-anchor='middle' fill='#eceef7' font-family='Arial' font-size='15'>Look for</text><text x='281' y='143' text-anchor='middle' fill='#eceef7' font-family='Arial' font-size='15'>evidence</text><path d='M346 127 H391' stroke='#5fd4c4' stroke-width='3'/><path d='M383 120 L392 127 L383 134' fill='none' stroke='#5fd4c4' stroke-width='3'/><rect x='396' y='91' width='128' height='72' rx='14' fill='#34354b'/><text x='460' y='121' text-anchor='middle' fill='#eceef7' font-family='Arial' font-size='15'>Proceed</text><text x='460' y='143' text-anchor='middle' fill='#eceef7' font-family='Arial' font-size='15'>together</text><path d='M280 165 V214 H103 V170' fill='none' stroke='#ff7a6e' stroke-width='3' stroke-dasharray='7 6'/><path d='M96 179 L103 168 L110 179' fill='none' stroke='#ff7a6e' stroke-width='3'/><text x='280' y='245' text-anchor='middle' fill='#ff7a6e' font-family='Arial' font-size='15'>If not: clarify, then check again</text><text x='280' y='284' text-anchor='middle' fill='#9ba0b8' font-family='Arial' font-size='13'>The goal is less joint effort—not fewer words at any cost.</text></svg>",
+        "visualCaption": "A small check can prevent a costly repair.",
+        "after": [
+          "In a Daisy 1 planning session, two people use “ready” differently; one means “started,” the other means “finished.” Before moving on, ask: “When you say ready, what should we be able to see?”",
+          "In small talk, your follow-up can test whether a thread is welcome: “You mentioned the workshop—what surprised you most?” If they brighten, continue; if not, shift. Are you getting evidence—or just assuming?"
+        ]
+      },
+      "lab": {
+        "title": "Check the shared meaning",
+        "paras": [
+          "A quick check lets you catch mismatches before they multiply."
+        ],
+        "exercise": "In one conversation today, pause after a key point and ask, “Am I making sense so far?” If needed, try: “Which part should I clarify?”"
+      },
+      "masters": null,
+      "steal": {
+        "line": "Clarity is something you build together.",
+        "paras": [
+          "Use a small check when the cost of misunderstanding is higher than the cost of one extra turn."
+        ],
+        "example": [
+          "“Before we move on, can you tell me what ‘done’ means in this case?”"
+        ]
+      }
+    },
+    {
       "date": "2026-12-10",
       "displayDate": "Thu · Dec 10",
       "domain": "Decision-Making",
@@ -1119,42 +1155,6 @@
         ],
         "example": [
           "“Before approving this pay freeze, let's price the extra departures it might cause—not assume the payroll saving survives.”"
-        ]
-      }
-    },
-    {
-      "date": "2026-10-13",
-      "displayDate": "Tue · Oct 13",
-      "domain": "Conversation",
-      "hook": "Ask the question their answer earns.",
-      "format": "carousel",
-      "insight": {
-        "title": "The responsive follow-up loop",
-        "paras": [
-          "In a study of speed-dating conversations, researchers analyzed 110 participants across more than 2,000 dates. People who asked more follow-up questions were more likely to get a mutual yes to a second date. The pattern points to a simple mechanism: a question tied to someone’s answer signals that you heard it. Huang and colleagues’ 2017 studies in the <em>Journal of Personality and Social Psychology</em> found that asking questions—especially follow-ups—was linked to greater perceived responsiveness and liking. That’s an <strong>empirical result</strong>, not a guarantee: the speed-dating finding was observational, and the studies don’t mean you should pepper someone with questions."
-        ],
-        "visualSvg": "<svg viewBox='0 0 560 320' xmlns='http://www.w3.org/2000/svg'><rect width='560' height='320' rx='20' fill='#1b1e30'/><text x='28' y='38' fill='#eceef7' font-size='19' font-family='sans-serif' font-weight='700'>THE RESPONSIVE FOLLOW-UP LOOP</text><rect x='30' y='75' width='145' height='64' rx='12' fill='#292d45' stroke='#5fd4c4' stroke-width='2'/><text x='102' y='103' fill='#eceef7' text-anchor='middle' font-size='15' font-family='sans-serif'>They share</text><text x='102' y='123' fill='#eceef7' text-anchor='middle' font-size='15' font-family='sans-serif'>a detail</text><path d='M180 107h35' stroke='#e8b84b' stroke-width='3'/><path d='m210 100 9 7-9 7' fill='none' stroke='#e8b84b' stroke-width='3'/><rect x='225' y='75' width='145' height='64' rx='12' fill='#292d45' stroke='#e8b84b' stroke-width='2'/><text x='297' y='103' fill='#eceef7' text-anchor='middle' font-size='15' font-family='sans-serif'>You pick up</text><text x='297' y='123' fill='#eceef7' text-anchor='middle' font-size='15' font-family='sans-serif'>one thread</text><path d='M375 107h35' stroke='#e8b84b' stroke-width='3'/><path d='m405 100 9 7-9 7' fill='none' stroke='#e8b84b' stroke-width='3'/><rect x='420' y='75' width='115' height='64' rx='12' fill='#292d45' stroke='#a48bfa' stroke-width='2'/><text x='477' y='103' fill='#eceef7' text-anchor='middle' font-size='15' font-family='sans-serif'>Ask a</text><text x='477' y='123' fill='#eceef7' text-anchor='middle' font-size='15' font-family='sans-serif'>follow-up</text><path d='M477 145v45H100v-44' fill='none' stroke='#5fd4c4' stroke-width='2' stroke-dasharray='6 5'/><path d='m93 153 7-9 7 9' fill='none' stroke='#5fd4c4' stroke-width='2'/><rect x='147' y='205' width='266' height='46' rx='12' fill='#292d45'/><text x='280' y='234' fill='#eceef7' text-anchor='middle' font-size='15' font-family='sans-serif'>They feel heard; the conversation deepens</text><text x='280' y='286' fill='#9ba0b8' text-anchor='middle' font-size='13' font-family='sans-serif'>Evidence supports the link—not a magic question count.</text></svg>",
-        "visualCaption": "A follow-up turns a detail into evidence of attention; the research supports a link, not a guaranteed outcome.",
-        "after": [
-          "At a workshop, someone says they changed careers after a difficult first job. Instead of switching to your own story, ask, “What made you decide it was time to leave?” Their answer gives the next question its footing.",
-          "In a planning session, a teammate says a decision is stalled while they wait for input. Ask, “What’s the one thing you need clarified to move?” You’re not just collecting status—you’re following the obstacle they named. Are you responding to their actual answer, or queuing up your next question?"
-        ]
-      },
-      "lab": {
-        "title": "Follow one thread",
-        "paras": [
-          "A specific follow-up makes curiosity feel like attention rather than an interview."
-        ],
-        "exercise": "In your next conversation, listen for one concrete detail. Ask: “You mentioned [detail]—what happened next?” Then let the answer shape whether you ask anything else."
-      },
-      "masters": null,
-      "steal": {
-        "line": "Ask the question their answer earns.",
-        "paras": [
-          "Use their last detail as your starting point; don’t rush to perform cleverness."
-        ],
-        "example": [
-          "“You said the handoff felt harder than expected. Which part surprised you most?”"
         ]
       }
     }
