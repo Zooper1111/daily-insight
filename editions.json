@@ -1,6 +1,42 @@
 {
   "editions": [
     {
+      "date": "2026-12-18",
+      "displayDate": "Fri · Dec 18",
+      "domain": "Leadership",
+      "hook": "A good system knows when to stop.",
+      "format": "carousel",
+      "insight": {
+        "title": "Build the stop into the system",
+        "paras": [
+          "A broken thread could keep a loom making flawed cloth while its operator watched. Sakichi Toyoda’s automatic loom stopped when a thread broke, so the problem surfaced before more defects accumulated. Toyota calls the principle <em>jidoka</em>: build in the ability to detect an abnormality, stop, and fix its cause before resuming. This is a production-system model, not a guarantee that every pause pays off; vague stop signals or no clear path to resolve them can create costly interruptions. ([global.toyota](https://global.toyota/en/company/plant-tours/production-system/?utm_source=openai))"
+        ],
+        "visualSvg": "<svg viewBox='0 0 560 320' xmlns='http://www.w3.org/2000/svg'><rect width='560' height='320' rx='20' fill='#1b1e30'/><text x='28' y='38' fill='#eceef7' font-size='18' font-family='sans-serif' font-weight='700'>JIDOKA · CONTAIN THE DEFECT</text><g font-family='sans-serif' font-size='14' text-anchor='middle'><rect x='28' y='92' width='104' height='66' rx='12' fill='#282d45' stroke='#ff7a6e' stroke-width='2'/><text x='80' y='120' fill='#eceef7'>Signal</text><text x='80' y='141' fill='#9ba0b8'>abnormality</text><path d='M136 125h24' stroke='#9ba0b8' stroke-width='2'/><path d='m155 119 8 6-8 6' fill='none' stroke='#9ba0b8' stroke-width='2'/><rect x='168' y='92' width='104' height='66' rx='12' fill='#382a3a' stroke='#ff7a6e' stroke-width='2'/><text x='220' y='130' fill='#ff7a6e' font-weight='700'>STOP</text><path d='M276 125h24' stroke='#9ba0b8' stroke-width='2'/><path d='m295 119 8 6-8 6' fill='none' stroke='#9ba0b8' stroke-width='2'/><rect x='308' y='92' width='104' height='66' rx='12' fill='#282d45' stroke='#e8b84b' stroke-width='2'/><text x='360' y='120' fill='#eceef7'>Find</text><text x='360' y='141' fill='#9ba0b8'>root cause</text><path d='M416 125h24' stroke='#9ba0b8' stroke-width='2'/><path d='m435 119 8 6-8 6' fill='none' stroke='#9ba0b8' stroke-width='2'/><rect x='448' y='92' width='84' height='66' rx='12' fill='#203a3a' stroke='#5fd4c4' stroke-width='2'/><text x='490' y='130' fill='#5fd4c4' font-weight='700'>RESUME</text></g><text x='28' y='215' fill='#9ba0b8' font-size='14' font-family='sans-serif'>Without a stop:</text><path d='M146 210h356' stroke='#ff7a6e' stroke-width='3'/><circle cx='225' cy='210' r='5' fill='#ff7a6e'/><circle cx='311' cy='210' r='5' fill='#ff7a6e'/><circle cx='397' cy='210' r='5' fill='#ff7a6e'/><text x='28' y='270' fill='#9ba0b8' font-size='14' font-family='sans-serif'>With a stop:</text><path d='M146 265h92' stroke='#5fd4c4' stroke-width='3'/><path d='M238 265h60' stroke='#e8b84b' stroke-width='3' stroke-dasharray='5 5'/><path d='M298 265h204' stroke='#5fd4c4' stroke-width='3'/><text x='268' y='293' fill='#e8b84b' font-size='12' font-family='sans-serif' text-anchor='middle'>cause corrected</text></svg>",
+        "visualCaption": "Stop the flow at the first reliable signal; fix the cause before work compounds.",
+        "after": [
+          "In a quarterly-planning session, a team spots that its proposal depends on an unverified assumption. Rather than polish the plan around it, they pause, name what must be checked, then resume with evidence.",
+          "In a product review, a confusing label keeps producing the same user mistake. Pause the rollout and investigate the label, not just each individual error. What signal should trigger a stop in your process?"
+        ]
+      },
+      "lab": {
+        "title": "Name your stop signal",
+        "paras": [
+          "A clear trigger makes it easier to catch a recurring problem before it spreads."
+        ],
+        "exercise": "Pick one process you’re part of. Write: “If we see ___, we pause ___ until we check ___.” Make the signal observable and the check specific."
+      },
+      "masters": null,
+      "steal": {
+        "line": "Don’t automate past the warning.",
+        "paras": [
+          "When the same error appears twice, treat it as evidence about the process—not merely a reason to work faster."
+        ],
+        "example": [
+          "“Before we move ahead, what would tell us this assumption is wrong?”"
+        ]
+      }
+    },
+    {
       "date": "2026-12-16",
       "displayDate": "Wed · Dec 16",
       "domain": "Innovation",
@@ -1050,42 +1086,6 @@
         ],
         "example": [
           "“Let’s set aside what we’ve already invested. What would make the next step worth doing now?”"
-        ]
-      }
-    },
-    {
-      "date": "2026-10-17",
-      "displayDate": "Sat · Oct 17",
-      "domain": "Communication",
-      "hook": "Your clearest explanation may still sound like static.",
-      "format": "carousel",
-      "insight": {
-        "title": "The curse of knowledge",
-        "paras": [
-          "A tapper hears a familiar song while drumming its rhythm on a table. The listener hears only knocks. In Elizabeth Newton’s 1990 Stanford dissertation, tappers expected listeners to identify about half the tunes; listeners identified very few. That small study illustrates the <strong>curse of knowledge</strong>: once you know something, it’s hard to imagine how little another person can infer from your clues. Camerer, Loewenstein, and Weber later examined the bias in economic experiments (1989). Caveat: Newton’s demonstration was a dissertation study, not a universal estimate of how people understand explanations."
-        ],
-        "visualSvg": "<svg viewBox='0 0 560 320' xmlns='http://www.w3.org/2000/svg'><rect width='560' height='320' rx='22' fill='#1b1e30'/><text x='28' y='42' fill='#eceef7' font-size='20' font-family='sans-serif' font-weight='700'>One message, two information sets</text><rect x='28' y='82' width='198' height='160' rx='16' fill='#292d43' stroke='#a48bfa' stroke-width='2'/><text x='48' y='116' fill='#a48bfa' font-size='15' font-family='sans-serif' font-weight='700'>EXPERT HEARS</text><text x='48' y='154' fill='#eceef7' font-size='18' font-family='sans-serif'>full idea</text><text x='48' y='184' fill='#9ba0b8' font-size='14' font-family='sans-serif'>context + terms</text><text x='48' y='210' fill='#9ba0b8' font-size='14' font-family='sans-serif'>+ missing steps</text><path d='M238 162 H316' stroke='#e8b84b' stroke-width='4'/><path d='M307 152 L319 162 L307 172' fill='none' stroke='#e8b84b' stroke-width='4'/><text x='250' y='143' fill='#e8b84b' font-size='13' font-family='sans-serif'>spoken cues</text><rect x='334' y='82' width='198' height='160' rx='16' fill='#292d43' stroke='#5fd4c4' stroke-width='2'/><text x='354' y='116' fill='#5fd4c4' font-size='15' font-family='sans-serif' font-weight='700'>LISTENER GETS</text><text x='354' y='154' fill='#eceef7' font-size='18' font-family='sans-serif'>few clues</text><text x='354' y='184' fill='#9ba0b8' font-size='14' font-family='sans-serif'>no hidden context</text><text x='354' y='210' fill='#9ba0b8' font-size='14' font-family='sans-serif'>no inner soundtrack</text><path d='M226 265 H334' stroke='#ff7a6e' stroke-width='2' stroke-dasharray='6 6'/><text x='168' y='294' fill='#ff7a6e' font-size='14' font-family='sans-serif'>The gap: what you know − what you said</text></svg>",
-        "visualCaption": "You hear the context in your head; your listener gets only the words you say.",
-        "after": [
-          "In a Daisy 1 planning session, you want the group to see why a task is waiting. “It has a dependency” may sound like jargon; “We can’t start until the design is approved” gives people the missing link.",
-          "When presenting a new idea, define the unfamiliar term before building on it. Ask yourself: what would someone who missed the last meeting need to know first?"
-        ]
-      },
-      "lab": {
-        "title": "Run the missing-context test",
-        "paras": [
-          "A quick listener check reveals gaps your own familiarity hides."
-        ],
-        "exercise": "Explain one current idea in two sentences to someone outside the work. Ask, “What do you think I mean, and what’s still unclear?” Replace one insider term or missing step."
-      },
-      "masters": null,
-      "steal": {
-        "line": "Give people the missing link.",
-        "paras": [
-          "Before you explain the next step, name the fact that makes it make sense."
-        ],
-        "example": [
-          "“We’re waiting on the design approval; once it’s in, we can begin.”"
         ]
       }
     }
