@@ -1,6 +1,42 @@
 {
   "editions": [
     {
+      "date": "2026-12-20",
+      "displayDate": "Sun · Dec 20",
+      "domain": "Communication",
+      "hook": "People remember the ending, not the average.",
+      "format": "carousel",
+      "insight": {
+        "title": "The peak-end effect",
+        "paras": [
+          "In a 1996 study, patients rated pain during colonoscopies and other procedures. Their later judgments tracked the worst moment and the final minutes more closely than the procedure’s total duration. Researchers Daniel Kahneman and Donald Redelmeier described this as a peak-and-end pattern: an empirical finding about remembered experience, not a literal formula for every situation. Caveat: memory is not the same as what someone actually endured; a polished ending cannot excuse a bad experience. ([pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/8857625/?utm_source=openai))"
+        ],
+        "visualSvg": "<svg viewBox='0 0 560 320' xmlns='http://www.w3.org/2000/svg'><rect width='560' height='320' rx='24' fill='#1b1e30'/><text x='36' y='42' fill='#eceef7' font-size='20' font-family='sans-serif' font-weight='700'>Live experience ≠ remembered summary</text><path d='M72 245H510M72 245V78' stroke='#9ba0b8' stroke-width='2'/><text x='75' y='275' fill='#9ba0b8' font-size='14' font-family='sans-serif'>beginning</text><text x='447' y='275' fill='#9ba0b8' font-size='14' font-family='sans-serif'>ending</text><text x='24' y='92' fill='#9ba0b8' font-size='13' font-family='sans-serif' transform='rotate(-90 24 92)'>felt intensity</text><path d='M82 207 C126 194 143 177 184 189 S242 128 281 101 S328 155 367 168 S426 191 449 177 S478 132 499 151' fill='none' stroke='#5fd4c4' stroke-width='5' stroke-linecap='round'/><circle cx='281' cy='101' r='8' fill='#ff7a6e'/><circle cx='499' cy='151' r='8' fill='#e8b84b'/><text x='245' y='83' fill='#ff7a6e' font-size='15' font-family='sans-serif' font-weight='700'>PEAK</text><text x='461' y='126' fill='#e8b84b' font-size='15' font-family='sans-serif' font-weight='700'>END</text><path d='M80 295H500' stroke='#a48bfa' stroke-width='2'/><path d='M80 289V301M500 289V301' stroke='#a48bfa' stroke-width='2'/><text x='165' y='316' fill='#a48bfa' font-size='13' font-family='sans-serif'>duration still matters to the experience</text><text x='108' y='66' fill='#9ba0b8' font-size='13' font-family='sans-serif'>Remembered judgment often leans on these moments</text></svg>",
+        "visualCaption": "The study found an association with peak and ending—not a universal memory calculator.",
+        "after": [
+          "In a product demo, a presenter hits a confusing permissions snag at the end. They resolve the real issue, then clearly name what remains uncertain; the audience leaves with both the value and the limitation in view.",
+          "In a quarterly-planning session, the hardest tradeoff dominates the room. End by stating the decision and its open question plainly. What true unresolved issue would you want people to remember?"
+        ]
+      },
+      "lab": {
+        "title": "Audit the last minute",
+        "paras": [
+          "A clear ending helps people recall what was decided without disguising the rough parts."
+        ],
+        "exercise": "Pick an upcoming meeting. Name its likely peak-friction moment and draft a 20-second close: “We decided ___. The open question is ___. Next, ___.” Make the ending accurate, not artificially upbeat."
+      },
+      "masters": null,
+      "steal": {
+        "line": "End with the truth people need to remember.",
+        "paras": [
+          "Before you wrap up today, say the decision, the remaining uncertainty, and the next step—in that order."
+        ],
+        "example": [
+          "“We’ll test the smaller scope first. We still need to check whether it solves the user’s main problem; we’ll decide after that review.”"
+        ]
+      }
+    },
+    {
       "date": "2026-12-18",
       "displayDate": "Fri · Dec 18",
       "domain": "Leadership",
@@ -1049,43 +1085,6 @@
         ],
         "example": [
           "“The completion rate is up. What evidence shows the customer-facing outcome improved too?”"
-        ]
-      }
-    },
-    {
-      "date": "2026-10-19",
-      "displayDate": "Mon · Oct 19",
-      "domain": "Decision-Making",
-      "hook": "Past effort is not a forecast.",
-      "format": "carousel",
-      "insight": {
-        "title": "The sunk-cost reset",
-        "paras": [
-          "In Britain’s 1969 cabinet debate, Concorde faced cancellation amid cost and sales doubts. The project survived, but the history is more complicated than “they’d spent too much”: leaders also weighed industrial and European aviation goals. The <em>sunk-cost effect</em> is an empirically studied bias: letting unrecoverable past investment sway what you do next (Arkes &amp; Blumer, 1985). Don’t mistake a famous label for a complete account of a real decision. ([academic.oup.com](https://academic.oup.com/ehr/article/138/594-595/1363/7499305?utm_source=openai))",
-          "Reset the choice: compare the <strong>expected value from here</strong> with the remaining cost and the best alternative. Past spending belongs in the history column, not the forecast—unless it changes future options, obligations, or learning."
-        ],
-        "visualSvg": "<svg viewBox='0 0 560 320' xmlns='http://www.w3.org/2000/svg'><rect width='560' height='320' rx='22' fill='#1b1e30'/><text x='28' y='42' fill='#eceef7' font-size='21' font-family='sans-serif' font-weight='700'>A forward-only decision</text><rect x='28' y='72' width='180' height='76' rx='12' fill='#34364a'/><text x='46' y='103' fill='#9ba0b8' font-size='15' font-family='sans-serif'>PAST SPEND</text><text x='46' y='128' fill='#9ba0b8' font-size='17' font-family='sans-serif'>Already gone →</text><path d='M220 110h40' stroke='#9ba0b8' stroke-width='2' stroke-dasharray='5 6'/><text x='273' y='116' fill='#e8b84b' font-size='15' font-family='sans-serif'>EXCLUDE</text><rect x='28' y='178' width='232' height='92' rx='12' fill='#19413f'/><text x='46' y='209' fill='#5fd4c4' font-size='15' font-family='sans-serif'>EXPECTED FUTURE VALUE</text><text x='46' y='240' fill='#eceef7' font-size='18' font-family='sans-serif'>Benefits from now</text><text x='278' y='232' fill='#eceef7' font-size='24' font-family='sans-serif'>vs.</text><rect x='338' y='178' width='194' height='92' rx='12' fill='#492d38'/><text x='354' y='209' fill='#ff7a6e' font-size='15' font-family='sans-serif'>FUTURE PRICE</text><text x='354' y='238' fill='#eceef7' font-size='16' font-family='sans-serif'>Remaining cost</text><text x='354' y='259' fill='#eceef7' font-size='16' font-family='sans-serif'>+ best alternative</text><text x='28' y='300' fill='#9ba0b8' font-size='14' font-family='sans-serif'>Continue only when the forward-looking case wins.</text></svg>",
-        "visualCaption": "Ignore what is unrecoverable; compare what comes next.",
-        "after": [
-          "A product team has spent weeks shaping a feature, but new feedback weakens the case. Before adding more work, compare its likely benefit from today with the remaining effort and the next-best use of that time.",
-          "In a strategy review, ask: “If we were choosing today, with what we know now, would we fund this next step?” If yes, name the future benefit; if no, stop or run a smaller test."
-        ]
-      },
-      "lab": {
-        "title": "Run the today test",
-        "paras": [
-          "A written reset separates evidence about the future from discomfort about changing course."
-        ],
-        "exercise": "Take one open decision. Write down past investment, expected future benefit, remaining cost, and best alternative. Cover the past-investment line; make the call from the other three."
-      },
-      "masters": null,
-      "steal": {
-        "line": "Decide from here, not from how far you’ve come.",
-        "paras": [
-          "Use this when a meeting starts treating effort already spent as proof that more effort is worthwhile."
-        ],
-        "example": [
-          "“Let’s set aside what we’ve already invested. What would make the next step worth doing now?”"
         ]
       }
     }
