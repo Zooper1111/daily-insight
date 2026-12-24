@@ -1,6 +1,42 @@
 {
   "editions": [
     {
+      "date": "2026-12-24",
+      "displayDate": "Thu · Dec 24",
+      "domain": "Conversation",
+      "hook": "A useful question opens a gap you can close.",
+      "format": "carousel",
+      "insight": {
+        "title": "Make curiosity answerable",
+        "paras": [
+          "Imagine a product demo where the builder lists features and listeners drift. Then she asks, “What would break if we removed setup?” Suddenly there’s a specific unknown to solve. Psychologist George Loewenstein’s <em>information-gap theory</em> says curiosity can arise when you notice a gap between what you know and what you want to know. It’s a theory, not a guaranteed attention trick: the gap needs to feel both relevant and closable. ([cmu.edu](https://www.cmu.edu/dietrich/sds/docs/loewenstein/PsychofCuriosity.pdf?utm_source=openai#page=1))"
+        ],
+        "visualSvg": "<svg viewBox='0 0 560 320' xmlns='http://www.w3.org/2000/svg'><rect width='560' height='320' rx='22' fill='#1b1e30'/><text x='32' y='42' fill='#eceef7' font-size='21' font-family='sans-serif' font-weight='700'>The answerable-gap mechanism</text><rect x='32' y='92' width='125' height='74' rx='14' fill='#292d43'/><text x='94' y='122' fill='#9ba0b8' font-size='14' text-anchor='middle' font-family='sans-serif'>WHAT I</text><text x='94' y='144' fill='#eceef7' font-size='17' text-anchor='middle' font-family='sans-serif'>know</text><path d='M165 129H211' stroke='#5fd4c4' stroke-width='3'/><path d='m204 121 9 8-9 8' fill='none' stroke='#5fd4c4' stroke-width='3'/><rect x='220' y='92' width='125' height='74' rx='14' fill='#3a3040'/><text x='282' y='122' fill='#ff7a6e' font-size='14' text-anchor='middle' font-family='sans-serif'>SPECIFIC</text><text x='282' y='144' fill='#eceef7' font-size='17' text-anchor='middle' font-family='sans-serif'>unknown</text><path d='M353 129H399' stroke='#e8b84b' stroke-width='3'/><path d='m392 121 9 8-9 8' fill='none' stroke='#e8b84b' stroke-width='3'/><rect x='408' y='92' width='120' height='74' rx='14' fill='#263a42'/><text x='468' y='122' fill='#5fd4c4' font-size='14' text-anchor='middle' font-family='sans-serif'>ANSWER</text><text x='468' y='144' fill='#eceef7' font-size='17' text-anchor='middle' font-family='sans-serif'>within reach</text><text x='32' y='219' fill='#a48bfa' font-size='15' font-family='sans-serif'>Too broad</text><text x='125' y='219' fill='#9ba0b8' font-size='15' font-family='sans-serif'>→ shrug</text><text x='282' y='219' fill='#e8b84b' font-size='15' font-family='sans-serif'>Relevant + solvable</text><text x='282' y='244' fill='#9ba0b8' font-size='15' font-family='sans-serif'>→ curiosity</text><text x='32' y='278' fill='#ff7a6e' font-size='15' font-family='sans-serif'>Unreachable</text><text x='125' y='278' fill='#9ba0b8' font-size='15' font-family='sans-serif'>→ frustration</text></svg>",
+        "visualCaption": "Curiosity needs a noticeable gap with a plausible path to an answer.",
+        "after": [
+          "In a planning session, the group is stuck debating dates. Ask, “Which one assumption would change our next decision?” The discussion shifts from opinions to a testable unknown.",
+          "At a gathering, trade “What do you do?” for “What’s something you’ve changed your mind about lately?” If the answer is too broad, narrow the gap: “What made you reconsider?”"
+        ]
+      },
+      "lab": {
+        "title": "Ask the narrow follow-up",
+        "paras": [
+          "A focused unknown invites a real answer; a huge one can feel like homework."
+        ],
+        "exercise": "In your next conversation, listen for a vague claim. Ask one follow-up that makes its missing piece concrete: “What changed?” or “Which part surprised you?”"
+      },
+      "masters": null,
+      "steal": {
+        "line": "Name the unknown, then make it answerable.",
+        "paras": [
+          "Before your next demo or discussion, replace a broad opener with one specific question people can actually resolve."
+        ],
+        "example": [
+          "“We have two options. What evidence would make you choose one over the other?”"
+        ]
+      }
+    },
+    {
       "date": "2026-12-22",
       "displayDate": "Tue · Dec 22",
       "domain": "Decision-Making",
@@ -1048,43 +1084,6 @@
         ],
         "example": [
           "“This could help on its own. Which other choice does it reinforce, and what are we willing to give up for it?”"
-        ]
-      }
-    },
-    {
-      "date": "2026-10-23",
-      "displayDate": "Fri · Oct 23",
-      "domain": "Product Thinking",
-      "hook": "Your queue is a forecast hiding in plain sight.",
-      "format": "carousel",
-      "insight": {
-        "title": "Little’s Law: work waiting is time",
-        "paras": [
-          "A planning session has 12 items underway, but the team finishes 4 each week. The work feels busy; the queue says each item takes about 3 weeks to get through. In 1961, operations researcher John Little proved the formal relationship behind this: average work in a stable system equals throughput × average time in the system. Rearranged: time = work in progress ÷ throughput. ([pubsonline.informs.org](https://pubsonline.informs.org/doi/abs/10.1287/opre.9.3.383?utm_source=openai))",
-          "For Daisy 1, imagine the planning group narrows active work from 12 items to 8 while still finishing 4 weekly: the average becomes 2 weeks. That is a useful estimate, not a promise—Little’s Law relates long-run averages; it doesn’t guarantee that cutting work-in-progress will preserve throughput. Check that your system is stable and define what counts as “in progress.”"
-        ],
-        "visualSvg": "<svg viewBox='0 0 560 320' xmlns='http://www.w3.org/2000/svg'><rect width='560' height='320' rx='22' fill='#1b1e30'/><text x='32' y='54' fill='#eceef7' font-size='23' font-family='sans-serif' font-weight='700'>Little’s Law · long-run averages</text><text x='40' y='125' fill='#5fd4c4' font-size='30' font-family='sans-serif' font-weight='700'>WIP</text><text x='125' y='125' fill='#eceef7' font-size='28' font-family='sans-serif'>÷</text><text x='164' y='125' fill='#e8b84b' font-size='25' font-family='sans-serif' font-weight='700'>throughput</text><text x='317' y='125' fill='#eceef7' font-size='28' font-family='sans-serif'>=</text><text x='362' y='125' fill='#ff7a6e' font-size='26' font-family='sans-serif' font-weight='700'>time</text><line x1='40' y1='158' x2='520' y2='158' stroke='#454963' stroke-width='2'/><text x='40' y='202' fill='#9ba0b8' font-size='17' font-family='sans-serif'>12 items ÷ 4 per week</text><text x='348' y='202' fill='#eceef7' font-size='19' font-family='sans-serif' font-weight='700'>= 3 weeks</text><text x='40' y='246' fill='#9ba0b8' font-size='17' font-family='sans-serif'>8 items ÷ 4 per week</text><text x='348' y='246' fill='#eceef7' font-size='19' font-family='sans-serif' font-weight='700'>= 2 weeks</text><text x='40' y='287' fill='#9ba0b8' font-size='14' font-family='sans-serif'>Only if throughput holds and the system is stable.</text></svg>",
-        "visualCaption": "At the same completion rate, fewer active items mean a shorter average flow time.",
-        "after": [
-          "In a Daisy 1 planning session, the group has 12 items in motion and wants to shorten delivery time. They pause new starts, finish existing items, and compare weekly completions; the useful signal is whether the queue shrinks without completions falling.",
-          "A client team sees requests piling up despite steady completions. Before asking people to work faster, calculate work-in-progress ÷ weekly throughput. Is the delay coming from too much work entering the system?"
-        ]
-      },
-      "lab": {
-        "title": "Read the queue",
-        "paras": [
-          "This turns vague urgency into a measurable flow question."
-        ],
-        "exercise": "Take under five minutes: estimate active items and weekly completions, then divide. Say: “We have about __ items in progress and finish __ per week, so the average flow time is about __ weeks.”"
-      },
-      "masters": null,
-      "steal": {
-        "line": "Don’t start faster than you finish.",
-        "paras": [
-          "Use this as a prompt to inspect the queue—not as a blanket rule to stop all new work."
-        ],
-        "example": [
-          "“Before we add another priority, what will we finish or pause?”"
         ]
       }
     }
