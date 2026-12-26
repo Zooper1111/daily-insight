@@ -1,6 +1,42 @@
 {
   "editions": [
     {
+      "date": "2026-12-26",
+      "displayDate": "Sat · Dec 26",
+      "domain": "Strategy",
+      "hook": "Your best customers can hide your next threat.",
+      "format": "carousel",
+      "insight": {
+        "title": "The low end can be a launchpad",
+        "paras": [
+          "In the 1960s, steel minimills made rougher, cheaper steel; at first, they could sell mainly to rebar buyers. Big mills were willing to leave that low-margin business and focus on customers wanting higher-grade steel. As minimills improved, they moved into tougher markets. Christensen’s theory of <em>disruptive innovation</em> describes this pattern: a foothold among overlooked or underserved customers, followed by improvement into the mainstream. It’s a theory, not a rule that every cheap newcomer will win; the foothold and improvement path matter. ([hbr.org](https://hbr.org/2015/12/what-is-disruptive-innovation?cm_vc=rr_item_page.top_right&referral=03758&utm_source=openai))"
+        ],
+        "visualSvg": "<svg viewBox='0 0 560 320' xmlns='http://www.w3.org/2000/svg'><rect width='560' height='320' rx='18' fill='#1b1e30'/><text x='28' y='34' fill='#eceef7' font-size='18' font-family='sans-serif' font-weight='700'>A foothold can move upmarket</text><path d='M70 260V65M70 260H520' stroke='#9ba0b8' stroke-width='2'/><text x='22' y='82' fill='#9ba0b8' font-size='12' font-family='sans-serif' transform='rotate(-90 22 82)'>Performance customers need</text><text x='405' y='293' fill='#9ba0b8' font-size='12' font-family='sans-serif'>Time →</text><path d='M70 135H520' stroke='#e8b84b' stroke-width='2' stroke-dasharray='6 6'/><text x='405' y='126' fill='#e8b84b' font-size='12' font-family='sans-serif'>Mainstream need</text><path d='M78 100C180 85 290 78 510 74' fill='none' stroke='#9ba0b8' stroke-width='4'/><text x='95' y='88' fill='#9ba0b8' font-size='12' font-family='sans-serif'>Incumbent: serves demanding buyers</text><path d='M78 225C180 220 250 193 315 160S430 112 510 95' fill='none' stroke='#5fd4c4' stroke-width='5'/><circle cx='90' cy='224' r='5' fill='#5fd4c4'/><text x='85' y='248' fill='#5fd4c4' font-size='12' font-family='sans-serif'>Entrant starts below mainstream</text><text x='302' y='183' fill='#eceef7' font-size='12' font-family='sans-serif'>improves →</text><text x='78' y='279' fill='#9ba0b8' font-size='11' font-family='sans-serif'>Schematic, not measured data</text></svg>",
+        "visualCaption": "A schematic: the entrant starts below mainstream needs, then improves toward them.",
+        "after": [
+          "A product team notices small customers making do with a clumsy workaround. Instead of dismissing them as low-value, it tests a simpler offer; if the team can improve it while keeping its economics, today’s foothold could become tomorrow’s competitor.",
+          "In a strategy review, a new AI tool looks weak on complex work but handles one narrow task cheaply. Ask: are users underserved, and is the tool improving toward the needs of your core customers?"
+        ]
+      },
+      "lab": {
+        "title": "Look where incumbents look away",
+        "paras": [
+          "A neglected segment can reveal a different basis of competition."
+        ],
+        "exercise": "Take five minutes: name one customer group your plan overlooks. Write what they use today, what “good enough” means to them, and one small test that could show whether the offer can improve."
+      },
+      "masters": null,
+      "steal": {
+        "line": "Don’t confuse “small today” with “irrelevant tomorrow.”",
+        "paras": [
+          "Use this as a prompt to investigate—not as proof that an overlooked segment will grow."
+        ],
+        "example": [
+          "“Which customers are we comfortable leaving behind—and what might they choose instead?”"
+        ]
+      }
+    },
+    {
       "date": "2026-12-24",
       "displayDate": "Thu · Dec 24",
       "domain": "Conversation",
@@ -1048,42 +1084,6 @@
         ],
         "example": [
           "“You’ve thought about this more than I have—would you be willing to give me one quick read? No worries if not.”"
-        ]
-      }
-    },
-    {
-      "date": "2026-10-25",
-      "displayDate": "Sun · Oct 25",
-      "domain": "Strategy",
-      "hook": "A good feature can still weaken your strategy.",
-      "format": "carousel",
-      "insight": {
-        "title": "Make the choices reinforce one another",
-        "paras": [
-          "In Michael Porter’s documented 1996 Southwest case, rapid gate turnarounds worked alongside choices such as no meals, assigned seats, or baggage transfers. Each supported frequent, low-cost flights. Porter called this <em>activity-system fit</em>: advantage comes from mutually reinforcing choices, not isolated best practices. It’s a strategy framework, not proof that any bundle wins. His case describes Southwest at that time; fit must be re-tested as customers and economics change. ([hbr.org](https://hbr.org/1996/11/what-is-strategy?ab=HP-hero-for-you-2&utm_source=openai))"
-        ],
-        "visualSvg": "<svg viewBox='0 0 560 320' xmlns='http://www.w3.org/2000/svg'><rect width='560' height='320' rx='22' fill='#1b1e30'/><text x='280' y='38' fill='#eceef7' font-size='19' text-anchor='middle' font-family='sans-serif' font-weight='700'>STRATEGY AS A FITTING SYSTEM</text><rect x='185' y='75' width='190' height='54' rx='12' fill='#a48bfa'/><text x='280' y='108' fill='#1b1e30' font-size='17' text-anchor='middle' font-family='sans-serif' font-weight='700'>Chosen promise</text><path d='M218 130 L150 183 M342 130 L410 183 M170 218 C205 280 355 280 390 218' fill='none' stroke='#5fd4c4' stroke-width='4'/><polygon points='144,182 158,185 149,196' fill='#5fd4c4'/><polygon points='416,182 402,185 411,196' fill='#5fd4c4'/><polygon points='280,275 272,263 288,263' fill='#5fd4c4'/><rect x='55' y='185' width='190' height='54' rx='12' fill='#2d3447'/><text x='150' y='208' fill='#eceef7' font-size='15' text-anchor='middle' font-family='sans-serif'>Activity A</text><text x='150' y='227' fill='#9ba0b8' font-size='12' text-anchor='middle' font-family='sans-serif'>supports the promise</text><rect x='315' y='185' width='190' height='54' rx='12' fill='#2d3447'/><text x='410' y='208' fill='#eceef7' font-size='15' text-anchor='middle' font-family='sans-serif'>Activity B</text><text x='410' y='227' fill='#9ba0b8' font-size='12' text-anchor='middle' font-family='sans-serif'>makes A more valuable</text><text x='280' y='303' fill='#e8b84b' font-size='13' text-anchor='middle' font-family='sans-serif'>A lone feature may add cost without strengthening the system</text></svg>",
-        "visualCaption": "Strategy gets stronger when each activity supports the others.",
-        "after": [
-          "In a Daisy 1 planning session, a team wants fewer stalled projects. More status fields alone create extra updates; pairing one clear signal with an owner and next action makes the information useful.",
-          "In a strategy memo, a leader considering a new service asks what existing choices it strengthens—and what trade-off it requires. Does the addition reinforce the promise, or merely add complexity?"
-        ]
-      },
-      "lab": {
-        "title": "Run a fit check",
-        "paras": [
-          "A quick system check can expose attractive additions that quietly undermine your chosen position."
-        ],
-        "exercise": "Pick one proposed change. Write its intended benefit, the two activities it strengthens, and one trade-off it requires. If you can’t name those connections, pause before adding it."
-      },
-      "masters": null,
-      "steal": {
-        "line": "Does this make the whole system stronger?",
-        "paras": [
-          "Use the question before approving a feature, process, or new commitment. Look for reinforcement—not just local improvement."
-        ],
-        "example": [
-          "“This could help on its own. Which other choice does it reinforce, and what are we willing to give up for it?”"
         ]
       }
     }
