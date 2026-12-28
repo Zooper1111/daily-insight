@@ -1,6 +1,42 @@
 {
   "editions": [
     {
+      "date": "2026-12-28",
+      "displayDate": "Mon · Dec 28",
+      "domain": "Product Thinking",
+      "hook": "Effort can make a product feel valuable",
+      "format": "carousel",
+      "insight": {
+        "title": "Let people complete something",
+        "paras": [
+          "In experiments, people who assembled boxes, folded origami, or built with Lego valued their finished creations more—even when they were amateurs. If they failed to finish or their work was undone, that boost disappeared. Researchers Norton, Mochon, and Ariely called this the <strong>IKEA effect</strong>: an <em>empirical result</em>, not a guarantee that adding effort improves a product. The useful boundary: effort can build attachment when it ends in a visible accomplishment. ([myscp.onlinelibrary.wiley.com](https://myscp.onlinelibrary.wiley.com/doi/10.1016/j.jcps.2011.08.002))"
+        ],
+        "visualSvg": "<svg viewBox='0 0 560 320' xmlns='http://www.w3.org/2000/svg'><rect width='560' height='320' rx='22' fill='#1b1e30'/><text x='32' y='44' fill='#eceef7' font-size='21' font-family='sans-serif' font-weight='700'>When does effort create attachment?</text><rect x='35' y='86' width='142' height='74' rx='14' fill='#292d45' stroke='#a48bfa' stroke-width='2'/><text x='106' y='116' fill='#eceef7' text-anchor='middle' font-size='16' font-family='sans-serif'>User effort</text><text x='106' y='140' fill='#9ba0b8' text-anchor='middle' font-size='13' font-family='sans-serif'>build · choose · make</text><path d='M183 123 H247' stroke='#5fd4c4' stroke-width='3'/><path d='M247 123 l-11 -7 v14 z' fill='#5fd4c4'/><rect x='255' y='86' width='142' height='74' rx='14' fill='#292d45' stroke='#5fd4c4' stroke-width='2'/><text x='326' y='116' fill='#eceef7' text-anchor='middle' font-size='16' font-family='sans-serif'>Finished result</text><text x='326' y='140' fill='#9ba0b8' text-anchor='middle' font-size='13' font-family='sans-serif'>clear sense of “I did it”</text><path d='M403 123 H467' stroke='#e8b84b' stroke-width='3'/><path d='M467 123 l-11 -7 v14 z' fill='#e8b84b'/><rect x='475' y='86' width='58' height='74' rx='14' fill='#292d45' stroke='#e8b84b' stroke-width='2'/><text x='504' y='117' fill='#eceef7' text-anchor='middle' font-size='13' font-family='sans-serif'>Value</text><text x='504' y='139' fill='#e8b84b' text-anchor='middle' font-size='12' font-family='sans-serif'>↑*</text><path d='M105 182 C105 226 214 226 254 202' fill='none' stroke='#ff7a6e' stroke-width='2' stroke-dasharray='6 6'/><text x='32' y='250' fill='#ff7a6e' font-size='15' font-family='sans-serif'>No completion → no reliable lift</text><text x='32' y='286' fill='#9ba0b8' font-size='12' font-family='sans-serif'>*Observed in specific experiments; not a universal rule.</text></svg>",
+        "visualCaption": "Effort matters most when it ends in a completed, visible result.",
+        "after": [
+          "A product team wants new users to understand a workflow, but a long explanation leaves them passive. Instead, guide each person through one small finished example; the result gives them something they made and can recognize.",
+          "In a workshop, people debate a plan but leave with nothing tangible. Ask them to draft one decision together, then check: did the work produce a finished artifact they can point to?"
+        ]
+      },
+      "lab": {
+        "title": "Design a finish line",
+        "paras": [
+          "A small, completable contribution can create more ownership than asking people to do more work."
+        ],
+        "exercise": "In five minutes, choose one explanation or onboarding step. Replace a paragraph of instructions with one tiny action that ends in a visible result. Ask a tester: “What did you just make or decide?”"
+      },
+      "masters": null,
+      "steal": {
+        "line": "Effort earns meaning when it reaches done.",
+        "paras": [
+          "Today, make the first contribution small enough to finish—and easy to see."
+        ],
+        "example": [
+          "“Let’s make one example together, then you can decide whether the approach works.”"
+        ]
+      }
+    },
+    {
       "date": "2026-12-26",
       "displayDate": "Sat · Dec 26",
       "domain": "Strategy",
@@ -1048,42 +1084,6 @@
         ],
         "example": [
           "“Before we add more tasks, let’s find out why this one keeps coming back.”"
-        ]
-      }
-    },
-    {
-      "date": "2026-10-27",
-      "displayDate": "Tue · Oct 27",
-      "domain": "Conversation",
-      "hook": "A small, sincere favor can change the tone.",
-      "format": "carousel",
-      "insight": {
-        "title": "The Ben Franklin effect",
-        "paras": [
-          "Benjamin Franklin recalled asking a rival legislator to lend him a rare book. The man did; their next conversation was friendlier, Franklin wrote. This is Franklin’s own retrospective account, not independent proof. ([gutenberg.org](https://www.gutenberg.org/files/148/148-h/148-h.htm?trk=article-ssr-frontend-pulse_little-text-block&utm_source=openai)) In a 1969 experiment, Jecker and Landy found that some participants who did a favor for a researcher later rated him more favorably. Their proposed explanation: we may adjust how we feel to fit an action we chose. It’s an empirical result, not a dependable social trick—the original study doesn’t guarantee the effect in everyday relationships. ([journals.sagepub.com](https://journals.sagepub.com/doi/abs/10.1177/001872676902200407?utm_source=openai))"
-        ],
-        "visualSvg": "<svg viewBox='0 0 560 320' xmlns='http://www.w3.org/2000/svg'><rect width='560' height='320' rx='24' fill='#1b1e30'/><text x='36' y='44' fill='#eceef7' font-size='20' font-family='sans-serif' font-weight='700'>A possible path—not a promise</text><rect x='34' y='94' width='138' height='82' rx='14' fill='#30334a'/><text x='103' y='127' fill='#e8b84b' text-anchor='middle' font-size='16' font-family='sans-serif'>Genuine,</text><text x='103' y='150' fill='#eceef7' text-anchor='middle' font-size='16' font-family='sans-serif'>small ask</text><path d='M176 135h35' stroke='#9ba0b8' stroke-width='3'/><path d='m204 127 9 8-9 8' fill='none' stroke='#9ba0b8' stroke-width='3'/><rect x='220' y='94' width='145' height='82' rx='14' fill='#30334a'/><text x='292' y='127' fill='#5fd4c4' text-anchor='middle' font-size='16' font-family='sans-serif'>They choose</text><text x='292' y='150' fill='#eceef7' text-anchor='middle' font-size='16' font-family='sans-serif'>to help</text><path d='M369 135h35' stroke='#9ba0b8' stroke-width='3'/><path d='m397 127 9 8-9 8' fill='none' stroke='#9ba0b8' stroke-width='3'/><rect x='414' y='94' width='112' height='82' rx='14' fill='#30334a'/><text x='470' y='127' fill='#a48bfa' text-anchor='middle' font-size='16' font-family='sans-serif'>Warmer</text><text x='470' y='150' fill='#eceef7' text-anchor='middle' font-size='16' font-family='sans-serif'>next exchange?</text><path d='M292 184v44h178' fill='none' stroke='#ff7a6e' stroke-width='2' stroke-dasharray='6 6'/><text x='292' y='256' fill='#ff7a6e' text-anchor='middle' font-size='14' font-family='sans-serif'>Pressure or a fake ask can break the trust.</text><text x='292' y='286' fill='#9ba0b8' text-anchor='middle' font-size='13' font-family='sans-serif'>Offer an easy no; accept it warmly.</text></svg>",
-        "visualCaption": "A real choice may invite warmth; pressure undermines it.",
-        "after": [
-          "In a Daisy 1 planning discussion, two collaborators disagree about which priority to tackle first. Instead of pushing your answer, ask, “Could you help me see what I’m missing?” Their explanation gives you a reason to understand each other—not a guarantee you’ll agree.",
-          "At work, ask someone for a brief, specific perspective only when you genuinely value it. What small question would make room for their judgment without making them feel obliged?"
-        ]
-      },
-      "lab": {
-        "title": "Ask for a real perspective",
-        "paras": [
-          "A bounded question lets someone help by choice, while giving you useful information."
-        ],
-        "exercise": "Think of one live disagreement. Ask, “What’s one factor you think I’m underweighting?” Listen without rebutting for two minutes; thank them, and make clear there’s no pressure to solve it."
-      },
-      "masters": null,
-      "steal": {
-        "line": "Invite insight; don’t manufacture obligation.",
-        "paras": [
-          "Use the question when you’re open to being changed by the answer. If they decline, keep the conversation easy."
-        ],
-        "example": [
-          "“You’ve thought about this more than I have—would you be willing to give me one quick read? No worries if not.”"
         ]
       }
     }
