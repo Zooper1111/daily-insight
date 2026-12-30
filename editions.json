@@ -1,6 +1,42 @@
 {
   "editions": [
     {
+      "date": "2026-12-30",
+      "displayDate": "Wed · Dec 30",
+      "domain": "Decision-Making",
+      "hook": "The best clue may be who stayed well.",
+      "format": "carousel",
+      "insight": {
+        "title": "Learn from the exception",
+        "paras": [
+          "In 1854, physician John Snow mapped cholera deaths in London’s Soho and noticed a cluster near the Broad Street pump. But the telling clues were nearby exceptions: a brewery and a workhouse had few deaths, and both had their own water supply. This is the logic of a <strong>negative control</strong>: compare cases that share the suspected cause with similar cases that don’t. It’s a tool in causal inference, not proof by itself; Snow’s observations were not a randomized experiment, and the pump-handle story can overstate what that action established. ([stacks.cdc.gov](https://stacks.cdc.gov/view/cdc/6914/cdc_6914_DS1.pdfLohr?utm_source=openai#page=20))"
+        ],
+        "visualSvg": "<svg viewBox='0 0 560 320' xmlns='http://www.w3.org/2000/svg'><rect width='560' height='320' rx='20' fill='#1b1e30'/><text x='28' y='42' fill='#eceef7' font-size='22' font-family='Arial' font-weight='700'>Test the cause, not just the cluster</text><text x='30' y='83' fill='#9ba0b8' font-size='14' font-family='Arial'>Same Soho outbreak</text><line x1='280' y1='105' x2='280' y2='270' stroke='#454960' stroke-width='2'/><text x='44' y='125' fill='#e8b84b' font-size='16' font-family='Arial' font-weight='700'>Suspected exposure</text><text x='310' y='125' fill='#5fd4c4' font-size='16' font-family='Arial' font-weight='700'>Negative control</text><rect x='38' y='146' width='220' height='96' rx='12' fill='#282b40'/><text x='55' y='178' fill='#eceef7' font-size='16' font-family='Arial'>Broad Street pump water</text><text x='55' y='211' fill='#ff7a6e' font-size='19' font-family='Arial' font-weight='700'>More deaths nearby</text><rect x='302' y='146' width='220' height='96' rx='12' fill='#282b40'/><text x='319' y='178' fill='#eceef7' font-size='16' font-family='Arial'>Brewery / workhouse</text><text x='319' y='211' fill='#5fd4c4' font-size='19' font-family='Arial' font-weight='700'>Different water source</text><text x='38' y='281' fill='#9ba0b8' font-size='15' font-family='Arial'>If the outcome tracks the exposure, the cause gains support.</text></svg>",
+        "visualCaption": "A nearby group with a different exposure helps test whether the suspected cause matters.",
+        "after": [
+          "In a planning session, a team sees delays clustered around one workstream. Before blaming its workload, compare similar work that didn’t use the same approval step; if only approval-bound work stalls, investigate that step.",
+          "When a product change coincides with better results, compare a similar group that didn’t receive it. What would you expect to see if your explanation were wrong?"
+        ]
+      },
+      "lab": {
+        "title": "Find the comparison",
+        "paras": [
+          "A useful exception can separate a plausible cause from a convenient story."
+        ],
+        "exercise": "Pick one recent result you’re trying to explain. Name the suspected cause, then find a nearby case where that cause was absent. Write one difference you’d expect if your explanation is right."
+      },
+      "masters": null,
+      "steal": {
+        "line": "What would we expect if we’re wrong?",
+        "paras": [
+          "Ask this before you commit to a cause. A strong explanation predicts not only what happened, but where the pattern should disappear."
+        ],
+        "example": [
+          "“If the approval step is the bottleneck, comparable work without that step should move faster.”"
+        ]
+      }
+    },
+    {
       "date": "2026-12-28",
       "displayDate": "Mon · Dec 28",
       "domain": "Product Thinking",
@@ -1048,42 +1084,6 @@
         ],
         "example": [
           "“We haven’t settled the timing, but we have chosen the direction; we’ll compare the two options on Friday.”"
-        ]
-      }
-    },
-    {
-      "date": "2026-10-29",
-      "displayDate": "Thu · Oct 29",
-      "domain": "Innovation",
-      "hook": "A good system knows when to stop.",
-      "format": "carousel",
-      "insight": {
-        "title": "Jidoka: stop defects at the source",
-        "paras": [
-          "A loom can keep weaving after a thread breaks, turning one small fault into yards of flawed cloth. Sakichi Toyoda designed stop mechanisms to halt the loom when a thread broke. Toyota later named the broader production principle <em>jidoka</em>: detect an abnormality, stop, fix its cause, then resume. This is a management principle, not a guarantee that every automated stop improves quality; the signal and response must be well designed. Toyota’s historical account traces the idea to Toyoda’s loom inventions. ([toyota-global.com](https://www.toyota-global.com/company/history_of_toyota/75years/text/taking_on_the_automotive_business/chapter1/section1/item4.html?utm_source=openai))"
-        ],
-        "visualSvg": "<svg viewBox='0 0 560 320' xmlns='http://www.w3.org/2000/svg'><rect width='560' height='320' rx='24' fill='#1b1e30'/><text x='28' y='42' fill='#eceef7' font-size='21' font-family='sans-serif' font-weight='700'>JIDOKA · contain the fault</text><text x='28' y='70' fill='#9ba0b8' font-size='14' font-family='sans-serif'>A short feedback loop prevents defect propagation</text><rect x='28' y='116' width='112' height='70' rx='12' fill='#292d43'/><text x='84' y='145' text-anchor='middle' fill='#eceef7' font-size='14' font-family='sans-serif'>Abnormality</text><text x='84' y='166' text-anchor='middle' fill='#ff7a6e' font-size='13' font-family='sans-serif'>thread breaks</text><path d='M145 151h25' stroke='#9ba0b8' stroke-width='2'/><path d='m166 145 7 6-7 6' fill='none' stroke='#9ba0b8' stroke-width='2'/><rect x='178' y='116' width='100' height='70' rx='12' fill='#3a2b3d'/><text x='228' y='145' text-anchor='middle' fill='#eceef7' font-size='14' font-family='sans-serif'>Stop</text><text x='228' y='166' text-anchor='middle' fill='#ff7a6e' font-size='13' font-family='sans-serif'>contain spread</text><path d='M283 151h25' stroke='#9ba0b8' stroke-width='2'/><path d='m304 145 7 6-7 6' fill='none' stroke='#9ba0b8' stroke-width='2'/><rect x='316' y='116' width='100' height='70' rx='12' fill='#20383a'/><text x='366' y='145' text-anchor='middle' fill='#eceef7' font-size='14' font-family='sans-serif'>Fix cause</text><text x='366' y='166' text-anchor='middle' fill='#5fd4c4' font-size='13' font-family='sans-serif'>not just symptom</text><path d='M421 151h25' stroke='#9ba0b8' stroke-width='2'/><path d='m442 145 7 6-7 6' fill='none' stroke='#9ba0b8' stroke-width='2'/><rect x='454' y='116' width='78' height='70' rx='12' fill='#292d43'/><text x='493' y='145' text-anchor='middle' fill='#eceef7' font-size='14' font-family='sans-serif'>Resume</text><text x='493' y='166' text-anchor='middle' fill='#5fd4c4' font-size='13' font-family='sans-serif'>with check</text><path d='M493 194v46H84v-46' fill='none' stroke='#a48bfa' stroke-width='2' stroke-dasharray='5 5'/><text x='288' y='263' text-anchor='middle' fill='#a48bfa' font-size='14' font-family='sans-serif'>feedback: learn why it failed</text></svg>",
-        "visualCaption": "Detect → stop → fix the cause → resume; the loop matters as much as the alarm.",
-        "after": [
-          "A product team is about to ship a confusing setup step. Instead of letting every user hit it, they pause rollout, inspect where people get stuck, and revise the step before expanding.",
-          "In a Daisy 1 planning discussion, you notice a task keeps returning unfinished. Ask what condition is producing the repeat; what signal would justify stopping the process before the same defect spreads?"
-        ]
-      },
-      "lab": {
-        "title": "Design a useful stop signal",
-        "paras": [
-          "A warning helps only when someone can recognize it, act on it, and learn from what happened."
-        ],
-        "exercise": "Pick one recurring snag in a project or meeting. In under five minutes, write: “We pause when ___; the owner checks ___; we resume when ___.” Make the trigger observable, not vague."
-      },
-      "masters": null,
-      "steal": {
-        "line": "Stop the spread; fix the cause.",
-        "paras": [
-          "Use this when a small defect is about to multiply into rework, confusion, or a bad decision."
-        ],
-        "example": [
-          "“Before we add more tasks, let’s find out why this one keeps coming back.”"
         ]
       }
     }
