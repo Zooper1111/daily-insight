@@ -1,6 +1,42 @@
 {
   "editions": [
     {
+      "date": "2027-01-01",
+      "displayDate": "Fri · Jan 1",
+      "domain": "Strategy",
+      "hook": "A shortcut can make everyone slower.",
+      "format": "carousel",
+      "insight": {
+        "title": "Braess’s paradox: when a shortcut jams the system",
+        "paras": [
+          "Imagine 4,000 drivers choosing between two routes. Each has one crowded stretch and one 45-minute stretch. With traffic split evenly, each trip takes 65 minutes. Now add a free link between the routes: every driver can choose a path that looks faster, but together they shift onto it, and each trip takes 80 minutes. <strong>Braess’s paradox</strong> is a formal result from Dietrich Braess’s 1968 traffic-network model: when people choose routes for themselves, adding a link can worsen everyone’s outcome. It shows equilibrium need not equal the system-wide optimum—not that every new shortcut causes gridlock. The result depends on demand, costs, and how people choose. ([oww-files-public.s3.amazonaws.com](https://oww-files-public.s3.amazonaws.com/9/9a/Braess.pdf?utm_source=openai#page=1))"
+        ],
+        "visualSvg": "<svg viewBox='0 0 560 320' xmlns='http://www.w3.org/2000/svg'><rect width='560' height='320' rx='20' fill='#1b1e30'/><text x='24' y='34' fill='#eceef7' font-size='17' font-family='sans-serif' font-weight='bold'>Same 4,000 drivers · different network</text><text x='34' y='72' fill='#9ba0b8' font-size='13' font-family='sans-serif'>NO SHORTCUT</text><text x='304' y='72' fill='#9ba0b8' font-size='13' font-family='sans-serif'>FREE LINK ADDED</text><g stroke='#5fd4c4' stroke-width='3' fill='none'><path d='M66 145L155 105L246 145M66 145L155 185L246 145'/><path d='M336 145L425 105L516 145M336 145L425 185L516 145'/></g><path d='M425 105L425 185' stroke='#ff7a6e' stroke-width='3' stroke-dasharray='6 5'/><g fill='#e8b84b'><circle cx='66' cy='145' r='6'/><circle cx='155' cy='105' r='6'/><circle cx='155' cy='185' r='6'/><circle cx='246' cy='145' r='6'/><circle cx='336' cy='145' r='6'/><circle cx='425' cy='105' r='6'/><circle cx='425' cy='185' r='6'/><circle cx='516' cy='145' r='6'/></g><g fill='#eceef7' font-family='sans-serif' font-size='12' text-anchor='middle'><text x='155' y='92'>x/100</text><text x='155' y='207'>x/100</text><text x='200' y='132'>45 min</text><text x='200' y='179'>45 min</text><text x='425' y='92'>x/100</text><text x='425' y='207'>x/100</text><text x='468' y='132'>45</text><text x='468' y='179'>45</text><text x='425' y='152' fill='#ff7a6e'>0 min</text><text x='155' y='250' font-size='15' fill='#5fd4c4'>2,000 each route → 65 min</text><text x='425' y='250' font-size='15' fill='#ff7a6e'>All choose shortcut → 80 min</text></g><text x='280' y='292' fill='#9ba0b8' font-size='12' font-family='sans-serif' text-anchor='middle'>x = cars using that crowded link · costs shown in minutes</text></svg>",
+        "visualCaption": "Individually attractive routes can produce a worse shared equilibrium.",
+        "after": [
+          "In a planning session, a team adds a supposedly faster approval path. Everyone sends work through it; the new queue slows the whole plan. Before adding a route, ask who else will choose it.",
+          "In a product discussion, a new shortcut may move effort onto a shared bottleneck. Map how people will respond—not just what the feature enables—and ask: if everyone takes the tempting path, does the system improve?"
+        ]
+      },
+      "lab": {
+        "title": "Test the shortcut before you build it",
+        "paras": [
+          "This quick check exposes whether a local improvement could shift costs onto the whole system."
+        ],
+        "exercise": "Pick one proposed shortcut in your work. Write who will use it, what becomes crowded if everyone does, and one alternative route. Ask a teammate: “If everyone chose this, what gets slower?”"
+      },
+      "masters": null,
+      "steal": {
+        "line": "A faster path isn’t always a faster system.",
+        "paras": [
+          "Use this line when a proposal improves one person’s route but may create a shared bottleneck."
+        ],
+        "example": [
+          "“Before we add this approval shortcut, let’s check whether it speeds up the whole flow—or just moves the queue.”"
+        ]
+      }
+    },
+    {
       "date": "2026-12-30",
       "displayDate": "Wed · Dec 30",
       "domain": "Decision-Making",
@@ -1047,43 +1083,6 @@
         ],
         "example": [
           "“Before we commit to the full build, what’s the smallest test that would tell us whether this is worth expanding?”"
-        ]
-      }
-    },
-    {
-      "date": "2026-10-31",
-      "displayDate": "Sat · Oct 31",
-      "domain": "Communication",
-      "hook": "The last minute can rewrite the whole meeting.",
-      "format": "carousel",
-      "insight": {
-        "title": "The peak-end rule",
-        "paras": [
-          "In a randomized 2003 trial, 682 colonoscopy patients were assigned either standard care or a version that added up to three minutes of less painful time at the end. The longer procedure was remembered as less unpleasant. Redelmeier, Katz, and Kahneman’s result helped demonstrate the <strong>peak-end rule</strong>: memory of an experience is shaped disproportionately by its most intense moment and its ending—not simply its total duration.",
-          "As a rough <em>psychological heuristic</em>, think: remembered impression ≈ peak + ending. This is not a precise formula or a license to prolong discomfort; the study concerns retrospective pain ratings in a specific medical setting."
-        ],
-        "visualSvg": "<svg viewBox='0 0 560 320' xmlns='http://www.w3.org/2000/svg'><rect width='560' height='320' rx='18' fill='#1b1e30'/><text x='28' y='34' fill='#eceef7' font-size='18' font-family='sans-serif' font-weight='700'>A gentler ending, a different memory</text><path d='M70 245H510M70 245V66' stroke='#9ba0b8' stroke-width='2'/><text x='28' y='78' fill='#9ba0b8' font-size='13' font-family='sans-serif'>more pain</text><text x='440' y='275' fill='#9ba0b8' font-size='13' font-family='sans-serif'>time →</text><path d='M80 218 C145 202 165 105 235 99 S325 140 382 164 S448 190 500 199' fill='none' stroke='#ff7a6e' stroke-width='4'/><path d='M80 218 C145 202 165 105 235 99 S325 140 382 164 S430 187 452 204 S480 219 500 223' fill='none' stroke='#5fd4c4' stroke-width='4'/><circle cx='235' cy='99' r='5' fill='#e8b84b'/><text x='246' y='92' fill='#e8b84b' font-size='13' font-family='sans-serif'>peak</text><text x='385' y='153' fill='#ff7a6e' font-size='13' font-family='sans-serif'>abrupt end</text><text x='390' y='240' fill='#5fd4c4' font-size='13' font-family='sans-serif'>less painful end</text><text x='82' y='296' fill='#9ba0b8' font-size='12' font-family='sans-serif'>Conceptual trajectories—not trial measurements</text></svg>",
-        "visualCaption": "Memory weights the high point and the ending more than the full timeline.",
-        "after": [
-          "A facilitator is wrapping a tense planning meeting: the team has chosen priorities, but people leave remembering the unresolved disagreement. She closes by naming the decision, what remains open, and the next check-in. The ending gives the meeting a clear landing without pretending the disagreement vanished.",
-          "In a demo or client explanation, end with the useful takeaway rather than a rushed final detail. Ask: what moment will people remember most—and what honest ending can help them make sense of it?"
-        ]
-      },
-      "lab": {
-        "title": "Design the landing",
-        "paras": [
-          "A clear close helps people leave with the point, not just the friction."
-        ],
-        "exercise": "Before your next meeting or explanation, write a 20-second close: “We decided ___. The open question is ___. Next, ___ will ___ by ___.” Say it aloud once."
-      },
-      "masters": null,
-      "steal": {
-        "line": "Give the ending a job.",
-        "paras": [
-          "Use your final sentence to resolve the opening question, name the decision, or make the next step unmistakable. Don’t use it to conceal a real problem."
-        ],
-        "example": [
-          "“We haven’t settled the timing, but we have chosen the direction; we’ll compare the two options on Friday.”"
         ]
       }
     }
